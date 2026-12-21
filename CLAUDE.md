@@ -1,4 +1,6 @@
-# Canal de negócios (nome a definir)
+# Negócios Reais
+
+*Quanto custa, quanto rende e se vale a pena.*
 
 Vídeos longos (16:9) no YouTube, de educação sobre negócios na prática. Motion graphics com Remotion, narração da ElevenLabs.
 

@@ -1,4 +1,6 @@
-# Canal de negócios (nome a definir)
+# Negócios Reais
+
+*Quanto custa, quanto rende e se vale a pena.*
 
 ```bash
 npm install

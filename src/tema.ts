@@ -1,4 +1,4 @@
-// Identidade provisória, até o canal ter nome e visual próprios.
+// Identidade provisória, até o canal Negócios Reais ter visual próprio.
 export const cores = {
   areia: '#F4F1EA',
   mostarda: '#F2B134',
