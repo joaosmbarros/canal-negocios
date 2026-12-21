@@ -4,7 +4,9 @@ description: Escreve o roteiro de um vídeo longo em capítulos, com indicaçõe
 ---
 Grave um arquivo por capítulo em `roteiros/<id>-<n>-<capitulo>.txt`. Linhas com `#` são indicações de tela e fontes.
 
-## Estrutura de referência (vale para a maioria dos vídeos, não é regra)
+## Estrutura de referência
+Use só quando se aplicar ao tema. Antes de escrever, escolha quais blocos fazem sentido; pode pular, juntar ou trocar a ordem, sem forçar vilão, caso histórico ou metáfora. Diga ao autor o que ficou de fora e por quê.
+
 1. **Cenário imediato (10–20 s):** uma dor, cena ou comportamento que o público viveu essa semana. Zero saudação.
 2. **Inversão da culpa (20–40 s):** "você acha que isso acontece por causa de X, mas é por causa de Y", sempre trocando um vilão moral por uma mecânica financeira ou de incentivo.
 3. **Prova numérica com contraste:** dois números lado a lado que quebrem a expectativa logo no primeiro ato, sem despejar tabela.
