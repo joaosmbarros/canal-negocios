@@ -19,3 +19,7 @@ Responda em português do Brasil.
 pauta → pesquisa → viabilidade → roteiro-longo → video-longo
 Cada episódio fica em `episodios/<id>/`. Um capítulo por conversa quando a conversa pesar.
 Paradas com o autor: tema, números e conclusão, roteiro e custo da narração, vídeo final.
+
+## Identidade visual
+Editorial e sóbria, sem ícones, degradês ou enfeites. Logo só com o nome, "Negócios / Reais" empilhado (avatar: nome ou "NR").
+Fundo #161616, texto #F2F1EE, cinzas. Verde e vermelho só em gráficos e números. Títulos em Newsreader, texto em Instrument Sans. Valores em `src/tema.ts`.

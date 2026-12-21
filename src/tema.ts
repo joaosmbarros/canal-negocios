@@ -1,13 +1,15 @@
-// Identidade provisória, até o canal Negócios Reais ter visual próprio.
+// Identidade editorial do Negócios Reais: sóbria, sem ícones; cor só em gráficos e números.
 export const cores = {
-  areia: '#F4F1EA',
-  mostarda: '#F2B134',
-  noite: '#111C2D',
-  verde: '#2FA66A',
-  vermelho: '#D9534F',
+  fundo: '#161616',
+  texto: '#F2F1EE',
+  apoio: '#BDBCB8',
+  cinza: '#8C8C8C',
+  linha: '#2E2E2E',
+  verde: '#4CB782',
+  vermelho: '#E06C63',
 } as const;
 
 export const fontes = {
-  titulo: '"Big Shoulders Display", "Arial Narrow", sans-serif',
-  texto: '"Archivo", system-ui, sans-serif',
+  titulo: 'Newsreader, Georgia, serif', // 400/500
+  texto: '"Instrument Sans", system-ui, sans-serif', // 400/600/700
 } as const;

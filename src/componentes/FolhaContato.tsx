@@ -21,7 +21,7 @@ export const FolhaContato: React.FC<FolhaContatoProps> = ({quadros, colunas, lar
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: cores.noite,
+        backgroundColor: cores.fundo,
         padding: MARGEM,
         display: 'grid',
         gridTemplateColumns: `repeat(${colunas}, ${larguraQuadro}px)`,
@@ -34,7 +34,7 @@ export const FolhaContato: React.FC<FolhaContatoProps> = ({quadros, colunas, lar
           <div
             style={{
               height: ALTURA_ROTULO,
-              color: cores.areia,
+              color: cores.texto,
               fontFamily: fontes.texto,
               fontWeight: 700,
               fontSize: 26,
