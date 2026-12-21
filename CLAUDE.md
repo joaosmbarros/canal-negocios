@@ -1,0 +1,19 @@
+# Canal de negócios (nome a definir)
+
+Vídeos longos (16:9) no YouTube, de educação sobre negócios na prática. Motion graphics com Remotion, narração da ElevenLabs.
+
+Responda em português do Brasil.
+
+## Poucas regras, sempre
+1. Notícias, sites e pesquisas simples na internet valem como fonte. Anote link e data de cada número.
+2. Estimativa aparece como estimativa (faixa, "cerca de"). Sem fonte nem estimativa explicada, o número não entra.
+3. Texto e análise são originais: não copiar roteiro nem matéria de ninguém.
+4. Não prometer lucro. Todo vídeo diz que os valores variam por cidade e que não é recomendação personalizada.
+5. A narração é voz de IA: nunca apresentá-la como especialista humano.
+6. Narração gasta créditos pagos: só gerar quando o autor pedir. Nunca ler o `.env`.
+7. A conclusão de cada vídeo é do autor.
+
+## Fluxo
+pauta → pesquisa → viabilidade → roteiro-longo → video-longo
+Cada episódio fica em `episodios/<id>/`. Um capítulo por conversa quando a conversa pesar.
+Paradas com o autor: tema, números e conclusão, roteiro e custo da narração, vídeo final.

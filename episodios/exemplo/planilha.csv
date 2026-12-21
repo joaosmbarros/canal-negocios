@@ -1,0 +1,11 @@
+﻿"Negócio";"Mercadinho de condomínio (exemplo inventado)"
+"Investimento";"40000"
+"Custos variáveis (fração das vendas)";"0,82"
+"Custos fixos por mês";"500"
+"Seu trabalho por mês";"800"
+"CDB líquido ao mês (fração)";"0,01"
+
+"Cenário";"Vendas por mês";"Ganho do negócio";"Ganho no CDB";"Meses para retorno"
+"pessimista";"9000";"=B9*(1-$B$3)-$B$4-$B$5";"=$B$2*$B$6";"=SE(C9>0;$B$2/C9;""não se paga"")"
+"provável";"12000";"=B10*(1-$B$3)-$B$4-$B$5";"=$B$2*$B$6";"=SE(C10>0;$B$2/C10;""não se paga"")"
+"otimista";"15000";"=B11*(1-$B$3)-$B$4-$B$5";"=$B$2*$B$6";"=SE(C11>0;$B$2/C11;""não se paga"")"

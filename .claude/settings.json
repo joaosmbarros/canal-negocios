@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(npm run narrar *)",
+      "Bash(node scripts/narrar.mjs *)"
+    ],
+    "deny": [
+      "Read(./.env)"
+    ]
+  }
+}

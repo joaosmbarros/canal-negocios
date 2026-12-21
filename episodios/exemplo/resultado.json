@@ -1,0 +1,24 @@
+{
+  "negocio": "Mercadinho de condomínio (exemplo inventado)",
+  "vendasEmpateCdb": 9444.44,
+  "cenarios": {
+    "pessimista": {
+      "vendas": 9000,
+      "ganho": 320,
+      "cdb": 400,
+      "mesesRetorno": 125
+    },
+    "provável": {
+      "vendas": 12000,
+      "ganho": 860,
+      "cdb": 400,
+      "mesesRetorno": 46.51
+    },
+    "otimista": {
+      "vendas": 15000,
+      "ganho": 1400,
+      "cdb": 400,
+      "mesesRetorno": 28.57
+    }
+  }
+}

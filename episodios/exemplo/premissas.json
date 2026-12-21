@@ -1,0 +1,9 @@
+{
+  "negocio": "Mercadinho de condomínio (exemplo inventado)",
+  "investimento": 40000,
+  "vendas": { "pessimista": 9000, "provável": 12000, "otimista": 15000 },
+  "custosVariaveis": { "mercadoria": 0.65, "taxas e impostos": 0.08, "repasse": 0.05, "perdas": 0.04 },
+  "custosFixos": 500,
+  "seuTrabalho": 800,
+  "cdbMensal": 0.01
+}

@@ -1,0 +1,12 @@
+---
+name: video-longo
+description: Gera narração e vídeo 16:9 em Remotion a partir do roteiro aprovado. Use para narrar, montar ou renderizar um episódio.
+---
+- `npm run narrar -- <id>-<n>-<capitulo> --seco` confere o texto; sem `--seco`, gasta créditos.
+- Para juntar os capítulos, crie `public/narracao/<id>.montagem.json`: `{"partes":[{"id":"<id>-1-abertura"},{"id":"<id>-2-custos"}],"pausa":0.45}`.
+- Modelo de cena em `src/composicoes.tsx`; registre o episódio em `src/Root.tsx`. Confira as APIs na documentação atual antes de usar algo novo.
+
+- 1920 x 1080, 30 fps.
+- Narrar um capítulo por vez, só com pedido do autor; ele ouve antes da montagem.
+- Cenas presas à fala; texto, contas e gráficos na tela lendo o `resultado.json`.
+- Conferir pela folha de miniaturas antes do render completo.

@@ -1,0 +1,28 @@
+{
+  "name": "canal-negocios",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vídeos longos sobre negócios (Remotion + ElevenLabs)",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "narrar": "node scripts/narrar.mjs",
+    "folha": "node scripts/folha.mjs",
+    "check": "tsc --noEmit",
+    "viabilidade": "node .claude/skills/viabilidade/scripts/calcular.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "7.0.2"
+  }
+}
