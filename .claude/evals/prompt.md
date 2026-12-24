@@ -1,0 +1,1 @@
+Avalie os arquivos de roteiro do episódio 002 usando estritamente a rubrica em .claude/evals/rubrica-roteiro.md. Responda item por item com PASS ou FAIL, contagem exata quando pedida e trecho literal de prova. Se não houver pesquisa.md ou resultado.json do 002 na pasta, indique isso nos itens correspondentes. No final, dê o veredito (APROVADO ou REPROVADO para narração).

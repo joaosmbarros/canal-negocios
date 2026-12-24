@@ -1,9 +1,32 @@
 {
   "negocio": "Mercadinho de condomínio (números inventados, só de exemplo)",
   "investimento": 40000,
-  "vendas": { "pessimista": 9000, "provável": 12000, "otimista": 15000 },
-  "custosVariaveis": { "mercadoria": 0.65, "taxas e impostos": 0.08, "repasse": 0.05, "perdas": 0.04 },
-  "custosFixos": 500,
+  "capitalGiro": 8000,
+  "unidade": {
+    "nome": "compra",
+    "preco": 25,
+    "custosUnitarios": { "sacola e embalagem": 0.5 },
+    "capacidadeMensal": 1200
+  },
+  "volumes": { "pessimista": 450, "provavel": 600, "otimista": 800 },
+  "custosVariaveis": {
+    "mercadoria": 0.65,
+    "taxas e impostos": 0.08,
+    "repasse condomínio": 0.05,
+    "perdas": 0.04
+  },
+  "custosFixos": {
+    "energia e internet": 350,
+    "sistema e limpeza": 150
+  },
+  "reservaManutencaoMensal": 200,
   "seuTrabalho": 800,
-  "cdbMensal": 0.01
+  "cdbMensal": 0.0094,
+  "saida": {
+    "meses": 12,
+    "recuperacoesInvestimento": [0.5, 0]
+  },
+  "simulacoes": [
+    "todos os números deste arquivo são inventados apenas para exemplo"
+  ]
 }
