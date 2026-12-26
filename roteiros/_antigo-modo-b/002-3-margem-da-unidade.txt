@@ -1,0 +1,21 @@
+# Cap. 3 - Margem de quê
+# TELA: duas barras lado a lado: "52% margem da unidade" e "31,7% EBITDA do grupo".
+# Fonte: EBITDA ajustado de 2025, 31,7%, depois do aluguel (pré-IFRS 16), release 4T25 (11/03/2026). A margem bruta caixa é antes de vendas, G&A e sede.
+Acontece que esses 52 por cento são a margem da unidade, medida antes das despesas de sede, de vendas e de administração, que a academia sozinha não paga na conta dela, mas que alguém paga. A margem da empresa inteira é menor: em 2025, o lucro operacional ajustado da Smart Fit ficou em 31,7 por cento da receita.
+
+# TELA: "31,7% - 7,1% = 24,6% (proxy, estimativa)".
+# resultado.json (proxy-ebitda-31-7): margemContribuicaoPct = 0,497; lucro provável = 92.251,49 (24,6% de 375.003).
+Pego esses 31,7 por cento e tiro a manutenção, de 7 por cento. Sobram uns 25, e essa seria a academia depois da sede. É uma aproximação minha, porque o número é do grupo todo e inclui TotalPass e outras receitas, não é um dado de unidade.
+
+# resultado.json (proxy-ebitda-31-7): equilibrio.empatandoCdb.unidadesMes = 2.370,81; vendasMes = 311.951,11
+Com essa margem, a conta muda de cara: pra empatar com o CDB, a academia precisaria de uns 2.370 alunos. Ou seja, manter 83 de cada 100 alunos da média.
+
+# resultado.json (proxy-ebitda-31-7): cenarios.provavel.sobraAlemDoCdb = 31.336,79; mesesRetorno = 68,29
+E com os 2.850 alunos, a sobra além do CDB cai pra uns 31 mil reais por mês. O dinheiro leva quase 6 anos pra voltar.
+
+# TELA: tabela de sensibilidade, alunos pra empatar com o CDB: 52% = 1.683 | 50% = 1.733 | 45% (hipótese) = 1.870 | proxy 24,6% = 2.371.
+# Fonte: release 3T26 (04/11/2026): margem bruta caixa de 50% e lucro bruto de R$ 2,5 mi por unidade nas maduras. No cenário, 50% aplicado à receita do 3T25 (R$ 4,5 mi).
+# resultado.json (madura-50-3t26): empatandoCdb.unidadesMes = 1.732,78
+Dá pra testar outras margens. No terceiro trimestre de 2026 a empresa divulgou 50 por cento nas maduras. Em reais, o lucro bruto por unidade subiu pra 2,5 milhões. Eu usei só os 50 por cento, sobre a receita do ano anterior, como teste de sensibilidade. Aí a academia precisaria de uns 1.730 alunos.
+
+Mas isso deixa uma dúvida no ar: se a conta fica tão mais apertada depois da sede, por que a Smart Fit continua abrindo centenas de academias por ano?

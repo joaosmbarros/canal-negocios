@@ -6,3 +6,8 @@ out/
 .DS_Store
 *.log
 dados/_brutos/
+
+# Áudio gerado (ElevenLabs), gravações de voz e transcrições de terceiros: fora do git
+public/narracao/
+episodios/*/gravacao/
+episodios/*/Transcripts_*.txt

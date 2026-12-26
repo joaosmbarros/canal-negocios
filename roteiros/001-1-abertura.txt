@@ -1,0 +1,11 @@
+# Cap. 1 - Abertura
+# TELA: "R$ 50 mil" sozinho no centro.
+Se você tá guardando dinheiro, já deve ter se perguntado: "e se eu investisse em um negócio?"
+
+# TELA: duas colunas, "CDB" e "Negócio".
+Digamos que você tenha cinquenta mil reais. Deixando no CDB, eles rendem uns quatrocentos e setenta por mês, já sem o imposto, e você não precisa fazer nada.
+
+# Fonte: CDI 13,65% em 18/12/2026, Banco Central, série 4389. IR 17,5%, Lei 11.033/2004.
+# resultado.json: empate[Base].cdbMes
+# TELA: "1.000" aparece e é riscado.
+Aí você pensa: se o negócio lucrar mil por mês, já vale a pena, né? Só que nessa conta tá faltando o seu trabalho.

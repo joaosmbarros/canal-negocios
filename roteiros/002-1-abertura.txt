@@ -1,0 +1,16 @@
+# Cap. 1 - Abertura
+# TELA: dois cartões lado a lado, "Smart Fit" e "Selfit", cada um com "plano de entrada a partir de R$ 99,90 por mês". Nada mais.
+# Fonte: smartfit.com.br/planos (lido em 22/12/2026) e selfitacademias.com.br/planos (print do autor, 24/12/2026). Preço de tabela, sem cidade, só do plano de entrada.
+Duas redes de academia low-cost. As duas anunciam o plano de entrada a partir de 99 reais e 90 centavos por mês. Uma tem mais de duas mil academias da marca. A outra fechou 2025 com 183.
+
+# TELA: "EBITDA contábil, 2025 (% da receita líquida): Smart Fit 47,7% | Selfit 47,6%". Rótulo pequeno: "antes do aluguel e dos juros; conta própria, feita igual nas duas".
+# Fonte: matriz.md, seção 3.3. DFP 2025 da Smart Fit (EY) e DF 2025 da Selfit (PwC). EBITDA contábil = resultado operacional + depreciação e amortização da DFC. Não é métrica publicada por nenhuma das duas. Receita líquida como base.
+Eu refiz a conta das duas pelas demonstrações financeiras auditadas de 2025, do mesmo jeito. Antes de pagar aluguel e juros, as duas ficam com quase a mesma fatia da receita: uns 48 por cento.
+
+# TELA: "Lucro líquido, 2025: Smart Fit 8,8% | Selfit 1,9% da receita líquida".
+# Fonte: DFP 2025 da Smart Fit: R$ 640,5 mi sobre R$ 7.241,7 mi. DF 2025 da Selfit: R$ 7,2 mi sobre R$ 386,1 mi.
+Mesmo assim, no fim do ano, a Esmárt Fit ficou com 8,8 por cento da receita como lucro. A Selfit, com 1,9 por cento.
+
+O vídeo é sobre essa diferença. Quem carrega a obra, o aluguel e a dívida de cada academia. O que o juro faz com uma margem parecida. E quanto dessa conta dá pra enxergar de fora, em quatro redes: Esmárt Fit, Selfit, Gaviões e uma que pediu recuperação judicial.
+
+# TELA (aviso legal curto, rodapé): "Valores variam por cidade e por unidade. Estimativas e contas próprias estão marcadas; este vídeo não é recomendação personalizada nem promessa de lucro. A narração é voz de IA."

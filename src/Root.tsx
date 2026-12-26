@@ -3,6 +3,7 @@ import {Composition} from 'remotion';
 import exemplo from '../episodios/exemplo/resultado.json';
 import {Episodio, type EpisodioProps} from './composicoes';
 import {ALTURA_ROTULO, FolhaContato, MARGEM, type FolhaContatoProps} from './componentes/FolhaContato';
+import {Ep001, type Ep001Props} from './episodios/Ep001';
 import {fontesCarregadas} from './fontes';
 import {carregarNarracao} from './narracao';
 
@@ -38,6 +39,16 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         durationInFrames={10 * FPS}
         defaultProps={{narracaoId: 'exemplo', narracao: null, resultado: exemplo} satisfies EpisodioProps}
+        calculateMetadata={metadadosComNarracao}
+      />
+      <Composition
+        id="Ep001"
+        component={Ep001}
+        width={1920}
+        height={1080}
+        fps={FPS}
+        durationInFrames={10 * FPS}
+        defaultProps={{narracaoId: '001', narracao: null} satisfies Ep001Props}
         calculateMetadata={metadadosComNarracao}
       />
       {/* Folha de miniaturas para conferência (npm run folha). Não é peça publicada. */}

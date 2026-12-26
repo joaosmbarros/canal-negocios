@@ -1,0 +1,17 @@
+# Cap. 4 - Fechamento
+# TELA: três degraus: "seu salário", "mais que o CDB", "lucro".
+Com tudo isso, por que alguém abre uma empresa? Porque ela pode crescer. O CDB paga a taxa combinada e para por aí, enquanto um bom negócio pode dobrar de tamanho, contratar gente e render com outra pessoa atendendo no balcão, mesmo que nada disso venha garantido.
+
+# TELA: frase central, só texto.
+No fim, o CDB paga sem você fazer nada, o negócio precisa te pagar e ainda sobrar um lucro.
+
+Por isso, antes de assinar um aluguel, vale responder com calma se o negócio paga o seu trabalho, se o que sobra passa do CDB e se você aguenta o tombo caso precise fechar.
+
+# TELA: aviso em texto: "Médias e estimativas. Mudam de cidade para cidade. Nada aqui é recomendação para o seu caso."
+Tudo isso são médias e estimativas, que mudam de cidade pra cidade.
+
+# TELA: planilha com "link na descrição", no máximo 5 s (só se o autor liberar a versão pública).
+A planilha com a conta tá na descrição, pra quem quiser testar com os próprios números.
+
+# TELA: fachada tipográfica "Lavanderia self-service".
+E tem um negócio que anda prometendo justamente isso de render sem você, uma tal da renda passiva: a lavanderia de autoatendimento, sem atendente e aberta o dia inteiro. Quantas vezes a máquina precisa girar pra isso ser verdade é a conta do próximo vídeo.

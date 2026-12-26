@@ -1,0 +1,23 @@
+# Cap. 2 - A conta
+# TELA: "cerca de R$ 130 por aluno/mês (estimativa)".
+# resultado.json: unidade.preco = 131,58 [simulação]
+# Fonte: R$ 4,5 mi ÷ 2.850 alunos ÷ 12. A empresa não divulga ticket em reais. Tabela do site: R$ 99,90 a R$ 159,90.
+Pra montar a conta, vale começar pelo aluno. A empresa não divulga a mensalidade média em reais, então eu estimei: dividindo a receita de uma academia pelos alunos dela, dá cerca de 130 reais por aluno por mês, o que cai no meio da faixa de preços dos planos no site. É só uma estimativa, porque o valor mistura planos e países e inclui a receita do TotalPass.
+
+# TELA: "2.850 alunos por academia (conta minha)".
+# Fonte: 4.187 mil alunos Smart Fit nas próprias ÷ 1.471 unidades, 3T25 (release 4T25).
+E quantos alunos? Dividindo os alunos da marca nas academias próprias, saem uns 2.850 por unidade. O aluguel, que a empresa chama de ocupação, pesa uns 18 por cento da receita do grupo, e eu tratei como custo fixo: se o aluno sai, o aluguel fica.
+
+# TELA: cascata de R$ 100: aluguel e equipe e resto = 48; manutenção = 7; sobra = 45.
+# resultado.json: cenarios.provavel.lucroAposTrabalho = 168.377,10; margemContribuicaoPct 0,70 (modelo)
+Multiplicando, são uns 375 mil reais por mês de receita. Depois de aluguel e equipe, ficam 52 por cento disso. Ainda precisa sair a manutenção dos aparelhos, que a empresa calcula em 7 por cento da receita, e sobram uns 168 mil reais por mês.
+
+# TELA: "CDB: 6,3 mi x 0,9669% = R$ 60.915/mês".
+# resultado.json: capital.cdbMes = 60.914,70. CDI 13,65% a.a. (BCB, série 4389, 18/12/2026), IR 15% (prazo acima de 720 dias).
+Agora o CDB. Imagine os 6,3 milhões parados, com o CDI a 13,65 por cento ao ano. Descontado o imposto de 15 por cento, eles rendem uns 61 mil reais por mês.
+
+# resultado.json: cenarios.provavel.sobraAlemDoCdb = 107.462,40; mesesRetorno = 37,42; equilibrio.empatandoCdb.unidadesMes = 1.683,27
+Então a academia média passa o CDB por uns 107 mil reais por mês, e o dinheiro volta em pouco mais de 3 anos. Pra só empatar, bastariam cerca de 1.680 alunos, bem abaixo da média de 2.850.
+
+# TELA: "Fora desta conta: maturação, IR/CSLL, juros de dívida, capital de giro, valor residual / recuperação na saída". Rótulo "simulação".
+Mas essa conta é simples de propósito: ela já pega a academia madura, o que leva uns dois anos, e deixa de fora o imposto sobre o lucro, os juros de uma dívida e qualquer dinheiro de giro. Também não entra o que se recuperaria na saída, se a academia fosse vendida ou fechada.

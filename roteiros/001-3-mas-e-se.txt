@@ -1,0 +1,20 @@
+# Cap. 3 - Objeções
+# TELA: "E se for só meio período?"
+Dá pra pensar em trabalhar só metade do tempo, e aí a régua desce pra uns 2 mil reais por mês, mas o negócio vai ter que funcionar sem você na outra metade, e isso costuma custar dinheiro.
+
+# resultado.json: empate[Meio período]
+# TELA: "E se os juros caírem?"
+Com os juros, o mercado espera uma queda em 2027. Isso não muda o jogo: um ponto a menos na taxa mexe em uns 35 reais na conta do mês.
+
+# Fonte: Focus de 21/12/2026 (Poder News): Selic 12,75% no fim de 2027. resultado.json: empate[Taxa menor]
+# TELA: "E a inflação?"
+O CDB também não é tudo isso que parece, porque, com a inflação esperada pro ano que vem, perto de metade daqueles 470 reais só repõe o valor que o dinheiro perdeu.
+
+# Fonte: Focus de 21/12/2026: IPCA 2027 de 5,38%. Conta: 50.000 x 5,38% / 12 = cerca de 224.
+# TELA: "E se der errado?"
+Agora, o que pesa mesmo é a chance de dar errado. Se você fecha depois de um ano e recupera só metade do que colocou, a empresa precisaria ter lucrado uns 5.700 reais por mês só pra empatar — e, sem recuperar nada, quase 7.800.
+
+# resultado.json: saida[0.5] e saida[0]. Recuperação é hipótese: dizer na tela.
+E fechar acontece bastante. Pelos dados do IBGE, de cada dez empresas com empregados que abriram em 2017, menos de quatro continuavam funcionando em 2022.
+
+# Fonte: IBGE (37,3%), via Band, 29/05/2026. Conferir no IBGE antes de narrar.

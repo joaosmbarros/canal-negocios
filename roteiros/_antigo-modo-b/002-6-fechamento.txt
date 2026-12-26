@@ -1,0 +1,17 @@
+# Cap. 6 - Fechamento
+# TELA: dois números lado a lado, "1.683" e "2.371", com "média: 2.850" embaixo. Rótulo: simulação.
+# resultado.json: base empatandoCdb = 1.683,27; proxy empatandoCdb = 2.370,81. Média = 2.850 (conta minha).
+Voltando à academia de 6,3 milhões: medida pela margem da unidade, ela passa o CDB com folga. Medida depois da sede, ela precisa de uns 2.370 alunos, 83 por cento dos que a média tem.
+
+# TELA: "CDI 13,65% a.a. (BCB, 18/12/2026)" e dois rótulos: "régua do CDB" e "custo da dívida". Rótulo: leitura do autor.
+# Fonte: CDI, BCB série 4389, 18/12/2026. A dívida da academia não entra no cálculo (lacuna).
+No Brasil, com o CDI em 13,65 por cento ao ano, o juro alto aperta um negócio que precisa de milhões por unidade pelos dois lados ao mesmo tempo: ele levanta a barra da renda fixa, que é o que o dinheiro faria parado, e encarece a dívida de quem precisa investir pra abrir cada porta. Sobra pouca margem de erro pra quem não tem escala pra diluir isso.
+
+# TELA: nota pequena, "O nível dos juros envolve inflação esperada e risco fiscal e de crédito. Lista de credores da Engenharia do Corpo não é pública."
+Isso não é uma sentença sobre o caso da Engenharia do Corpo: o nível dos juros no Brasil passa por inflação esperada e por risco fiscal e de crédito, e como a lista de credores não é pública, não dá pra cravar que foi isso que quebrou a rede.
+
+# TELA: "Planilha com as contas: link na descrição." (até 5 s)
+# TELA (aviso padrão, rodapé): "Valores variam por cidade e por unidade. Estimativas e simulações; este vídeo não é recomendação personalizada nem promessa de lucro. A narração é voz de IA."
+A planilha com essas contas fica na descrição, se você quiser trocar os números.
+
+Se até uma academia madura do tamanho da Smart Fit precisa segurar mais de quatro em cada cinco alunos só pra empatar com a renda fixa, fica a pergunta antes de abrir qualquer porta no Brasil: com o dinheiro custando tão caro, quem ainda consegue entrar nesse jogo sem já nascer gigante?

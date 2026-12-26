@@ -1,0 +1,13 @@
+# Cap. 2 - A conta
+# TELA: relógio de horas, "45 h por semana".
+Quem trabalha por conta própria no Brasil faz, em média, 45 horas por semana e ganha cerca de 3.140 reais por mês, o que dá uns 16 reais por hora.
+
+# Fonte: horas, IBGE 1º tri/2026 (Agência Brasil, 14/05/2026). Renda, IBGE SIDRA 5440, 3º tri/2026.
+Se o negócio não paga nem isso, no fim você colocou 50 mil pra arrumar um emprego que paga mal.
+
+# TELA: barra empilhada: trabalho 3.140 + CDB 470 = 3.610.
+Então, pra empatar, a empresa precisa cobrir o seu trabalho e mais o que o dinheiro renderia parado, o que fica perto de 3.600 reais por mês.
+
+E aqui lucro é o que sobra de verdade, depois de pagar aluguel, fornecedor, imposto e a depreciação dos seus equipamentos.
+
+O curioso é o peso de cada parte: de cada dez reais que a empresa precisa lucrar pra empatar, quase nove são o pagamento do seu tempo.

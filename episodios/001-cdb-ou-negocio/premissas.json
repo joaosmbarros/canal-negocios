@@ -1,0 +1,23 @@
+{
+  "negocio": "Empresa genérica de R$ 50 mil x CDB",
+  "investimento": 50000,
+  "cdi": 0.1365,
+  "cdiMenor": 0.1265,
+  "percentualCdi": 1,
+  "irCdb": 0.175,
+  "rendaMensal": 3140,
+  "horasSemana": 45,
+  "semanasPorMes": 4.345,
+  "prazosAnos": [
+    2,
+    3,
+    5
+  ],
+  "recuperadoNaSaida": [
+    1,
+    0.5,
+    0
+  ],
+  "ipca2027": 0.0538,
+  "sobrevivencia5Anos": 0.373
+}
