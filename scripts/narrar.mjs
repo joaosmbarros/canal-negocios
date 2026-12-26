@@ -8,6 +8,9 @@
 //
 //   --voz=B   usa a voz ELEVENLABS_VOZ_B do .env (vale para qualquer nome: --voz=C usa ELEVENLABS_VOZ_C).
 //             Sem --voz, usa ELEVENLABS_VOICE_ID.
+//   --velocidade=0.95  fala um pouco mais devagar (1 = normal)
+//   --saida=<nome>     grava com outro nome, sem mexer no roteiro
+//   --voz-id=<id>      usa o id de uma voz direto, sem passar pelo .env
 //   --seco    só mostra o texto, a contagem de caracteres e a voz, sem chamar a API
 //   --forcar  sobrescreve uma narração que já existe (gasta créditos de novo)
 //
@@ -28,8 +31,15 @@ export function alinhamentoParaPalavras(alignment) {
   const {characters, character_start_times_seconds: ini, character_end_times_seconds: fim} = alignment;
   const palavras = [];
   let atual = null;
+  let marcacao = false;
   for (let i = 0; i < characters.length; i++) {
     const c = characters[i];
+    // pula marcações como <break time="0.4s" />, que não são faladas
+    if (c === '<') marcacao = true;
+    if (marcacao) {
+      if (c === '>') marcacao = false;
+      continue;
+    }
     if (/\s/.test(c)) {
       if (atual) palavras.push(atual);
       atual = null;
@@ -58,6 +68,9 @@ async function main() {
   const seco = args.includes('--seco');
   const forcar = args.includes('--forcar');
   const argVoz = args.find((a) => a.startsWith('--voz='));
+  const opcao = (n) => args.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
+  const velocidade = Number(opcao('velocidade') ?? 1);
+  const nomeSaida = opcao('saida') ?? id;
   const nomeVoz = argVoz ? argVoz.slice('--voz='.length).trim().toUpperCase() : null;
   if (!id) {
     console.error('Uso: npm run narrar -- <id> [--voz=<nome>] [--seco] [--forcar]   (lê roteiros/<id>.txt)');
@@ -71,7 +84,7 @@ async function main() {
   // .env fica fora do git. process.loadEnvFile existe no Node 20.12+ e 21.7+.
   if (existsSync(join(raiz, '.env'))) process.loadEnvFile(join(raiz, '.env'));
   const varVoz = nomeVoz ? `ELEVENLABS_VOZ_${nomeVoz}` : 'ELEVENLABS_VOICE_ID';
-  const vozId = process.env[varVoz];
+  const vozId = opcao('voz-id') ?? process.env[varVoz];
   // No --seco a API não é chamada, então só avisa (dá para conferir o texto sem .env).
   if (!vozId && !seco) {
     console.error(`Falta ${varVoz} no .env (copie de .env.example).`);
@@ -91,8 +104,8 @@ async function main() {
   }
 
   const pastaSaida = join(raiz, 'public', 'narracao');
-  const arqAudio = join(pastaSaida, `${id}.mp3`);
-  const arqJson = join(pastaSaida, `${id}.json`);
+  const arqAudio = join(pastaSaida, `${nomeSaida}.mp3`);
+  const arqJson = join(pastaSaida, `${nomeSaida}.json`);
   if (existsSync(arqAudio) && !forcar) {
     console.error(`Já existe ${arqAudio}. Use --forcar para gerar de novo (gasta créditos).`);
     process.exit(1);
@@ -110,7 +123,7 @@ async function main() {
   const resp = await fetch(url, {
     method: 'POST',
     headers: {'xi-api-key': chave, 'Content-Type': 'application/json'},
-    body: JSON.stringify({text: texto, model_id: modelo}),
+    body: JSON.stringify({text: texto, model_id: modelo, voice_settings: {speed: velocidade}}),
   });
   if (!resp.ok) {
     console.error(`Erro ${resp.status} da ElevenLabs:\n${await resp.text()}`);
@@ -131,7 +144,7 @@ async function main() {
   writeFileSync(
     arqJson,
     JSON.stringify(
-      {id, texto, audio: `narracao/${id}.mp3`, duracaoSegundos, palavras, vozId, voz: nomeVoz, modelo, geradoEm: new Date().toISOString()},
+      {id: nomeSaida, texto: texto.replace(/ ?<[^>]+>/g, ''), audio: `narracao/${nomeSaida}.mp3`, velocidade, duracaoSegundos, palavras, vozId, voz: nomeVoz, modelo, geradoEm: new Date().toISOString()},
       null,
       2,
     ),
