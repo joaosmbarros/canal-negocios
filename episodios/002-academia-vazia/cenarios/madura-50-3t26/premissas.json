@@ -1,0 +1,40 @@
+{
+  "negocio": "Smart Fit, 1 academia própria madura (margem bruta caixa 50%, 3T26) x CDB",
+  "investimento": 6300000,
+  "capitalGiro": 0,
+  "unidade": {
+    "nome": "aluno/mês",
+    "preco": 131.58,
+    "custosUnitarios": {},
+    "capacidadeMensal": null
+  },
+  "volumes": {
+    "pessimista": 2422.5,
+    "provavel": 2850
+  },
+  "custosVariaveis": {
+    "pessoal, terceiros, consumo e outros (hipótese: proporcionais à receita)": 0.32
+  },
+  "custosFixos": {
+    "ocupação (aluguel e afins), rígida: 18% da receita de referência de R$ 375 mil/mês": 67500
+  },
+  "reservaManutencaoMensal": 26625,
+  "seuTrabalho": 0,
+  "cdbMensal": 0.009669,
+  "simulacoes": [
+    "Variante: margem bruta caixa de 50% das maduras no 3T26 (release 3T26, pré-IFRS 16). Ocupação rígida de 18% mantida; variável sobe para 32% (hipótese).",
+    "Ticket implícito de R$ 131,58 por aluno/mês é ESTIMATIVA: receita líquida média por academia própria (R$ 4,5 mi/ano, 3T25) ÷ 2.850 alunos ÷ 12. Mistura países (receita da rede inteira, não só Brasil), planos e receita de TotalPass (12% da receita das próprias no Brasil), que não entra na base de alunos. A empresa não divulga ticket em R$.",
+    "Alunos por academia (2.850) é conta minha: 4.187 mil alunos Smart Fit próprias ÷ 1.471 unidades (3T25), sem TotalPass.",
+    "Receita de referência de R$ 375.000/mês = R$ 4,5 mi ÷ 12 (release 3T25/4T25, média por academia própria, anualizada).",
+    "Divisão custo fixo x variável é HIPÓTESE: a release só abre o custo caixa por natureza (ocupação, pessoal, consumo, outros) para o grupo, não por unidade. Aqui só a ocupação (18% da receita, estimativa minha sobre o grupo: R$ 1.329,1 mi ÷ R$ 7.241,7 mi em 2025) é tratada como rígida; o restante (30%) varia com a receita, o que é otimista para pessoal. A margem do cenário provável fecha em 52% de propósito.",
+    "Margem bruta caixa de 52% (maduras, 3T25/4T25) é pré-IFRS 16 (já desconta o aluguel em caixa), mas é ANTES de despesas de sede, vendas e administrativas, de IR/CSLL e do capex.",
+    "Cenário pessimista = queda de 15% nos alunos por academia, mantendo a ocupação rígida: HIPÓTESE do autor, não dado da empresa.",
+    "Capital de giro = 0: a empresa não divulga capital de giro por unidade; mensalidade recorrente paga adiantada tende a reduzir a necessidade de giro. Lacuna, tratada como zero.",
+    "Investimento de R$ 6,3 mi é o capex médio por academia nova em 2025 (release 4T25, primário); não inclui compra de ponto comercial nem custos pré-operacionais.",
+    "Reserva de manutenção de R$ 26.625/mês = 7,1% de R$ 4,5 mi ÷ 12 (capex de manutenção sobre receita das maduras, 2025).",
+    "CDB mensal de 0,9669% = CDI 13,65% a.a. (BCB, série 4389, 18/12/2026) × 100% do CDI × (1 − 15% de IR) ÷ 12 = 0,9669%. IR de 15% porque o dinheiro fica parado mais de 720 dias (retorno de 3 a 8 anos). O episódio 001 usou 17,5%.",
+    "seuTrabalho = 0: operação corporativa, sem pró-labore de dono.",
+    "Não há maturação no cálculo: o payback começa já com a unidade madura. Unidades novas levam cerca de 24 meses para amadurecer (a empresa considera madura a unidade com ao menos 24 meses). O payback real é mais longo.",
+    "Fora do cálculo: IR/CSLL, despesas de sede e G&A rateadas, juros do financiamento e valor residual/saída. Payback e m² médio não são divulgados."
+  ]
+}

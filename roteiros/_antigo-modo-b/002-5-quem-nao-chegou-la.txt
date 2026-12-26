@@ -1,0 +1,22 @@
+# Cap. 5 - Quem não chegou lá
+# TELA: "Engenharia do Corpo: recuperação judicial protocolada em 03/12/2026; processamento deferido em 04/12/2026".
+# Fonte: Jornal do Comércio, 07/12/2026 e 09/12/2026. Só o início das matérias é público.
+Do outro lado dessa conta tem uma rede que não aguentou. Segundo o Jornal do Comércio, com base no que está público da matéria, a Engenharia do Corpo, do Rio Grande do Sul, entrou em recuperação judicial no começo de dezembro, com uma dívida de 190,9 milhões de reais.
+
+# TELA: "~60 unidades | ~150 mil alunos | 29 empresas do grupo (nem todas as unidades)".
+# Fonte: Jornal do Comércio, 07 e 09/12/2026.
+São cerca de 60 unidades e 150 mil alunos ativos. O processo cobre 29 empresas do grupo, mas não todas as unidades da marca.
+
+# TELA: "Alunos por unidade: Engenharia do Corpo ~2.500 | Smart Fit próprias ~2.850 (estimativas). Unidades Smart Fit: 2.048 | Engenharia do Corpo: ~60."
+# Fonte: 150 mil ÷ 60; 4.187 mil ÷ 1.471 (3T25); Smart Fit marca = 2.048 unidades no 4T25 (a rede inteira, com Bio Ritmo, soma 2.084).
+Dividindo, dá uns 2.500 alunos por unidade, na mesma ordem de grandeza dos 2.850 da Smart Fit nas próprias. O que muda é o tamanho da rede: a marca Smart Fit tem 2.048 unidades, e a Engenharia do Corpo, uns 60.
+
+# TELA: "Causas citadas pela empresa: pandemia, enchentes no RS e juros elevados. Versão da empresa, não verificada." e "Composição da dívida: fora do trecho público."
+A empresa cita a pandemia, as enchentes no Rio Grande do Sul e os juros elevados, e essa é a versão dela. Como o trecho público não mostra a composição da dívida, não dá pra saber quanto é aluguel, quanto é banco e quanto é fornecedor, nem se a evasão pesou.
+
+# TELA: "CDI 13,65% a.a. (BCB, 18/12/2026)". Rótulo: "interpretação do autor".
+O que dá pra dizer, e isso já é interpretação minha, é que o juro que levanta a régua do CDB, de 13,65 por cento ao ano, é o mesmo que encarece a dívida de quem precisa abrir porta nova.
+
+# TELA: "Bluefit, 2021: 10 de 83 unidades na Grande SP fechadas em disputa com o master franqueado. Sem valores divulgados."
+# Fonte: TradeMap, 17/12/2021.
+E tem um risco de outro tipo, que apareceu na Bluefit em 2021. Dez de 83 unidades da Grande São Paulo fecharam numa briga de contrato com o master franqueado, e, segundo a matéria, o motivo não foi a queda de alunos. Não há valores, então vale só como lembrete de que contrato também fecha academia.

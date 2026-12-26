@@ -1,0 +1,16 @@
+# Cap. 1 - Abertura
+# TELA: texto simples, "Pedido de cancelamento: ir à unidade, assinar, 30 dias de aviso".
+# Fonte: FAQ Smart Fit (smartfit.com.br), lida em 22/12/2026. O termo de adesão não foi lido.
+Para cancelar a matrícula numa academia da Smart Fit, o aluno precisa ir até a unidade e assinar um requerimento, e a rede ainda pode cobrar mais um mês, porque o aviso é de 30 dias. Na prática, esse prazo mantém a receita da academia por mais tempo, o que pesa quando cada unidade nova exige um investimento tão alto.
+
+# TELA: "1 academia própria Smart Fit (média)" no centro. Abaixo, pequeno: "estimativas e médias; valores variam por cidade e por unidade; não é recomendação personalizada nem promessa de lucro".
+# Fonte: receita média por academia própria, R$ 4,5 mi (3T25, anualizada), transcrição do 3T25, 07/11/2025.
+Uma academia própria da rede fatura, em média, cerca de 4,5 milhões de reais por ano.
+
+# TELA: "52%" em verde, sobre fundo escuro.
+# Fonte: margem bruta caixa das maduras, 52%, release 4T25 (11/03/2026).
+A própria empresa informa que, nas unidades maduras, 52 por cento dessa receita sobra depois de pagar o aluguel e a equipe.
+
+# TELA: "R$ 6,3 mi" ao lado de "CDB". Nota pequena: "não inclui compra de ponto comercial".
+# Fonte: capex por academia nova, R$ 6,3 mi em 2025, release 4T25 (275 unidades próprias da marca). Não inclui compra de ponto comercial.
+Abrir uma unidade nova custou, em média, 6,3 milhões de reais em 2025, e esse dinheiro também poderia ficar aplicado num CDB, de modo que a margem de 52 por cento precisa render mais do que ele renderia parado.

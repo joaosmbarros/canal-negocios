@@ -1,0 +1,69 @@
+{
+  "negocio": "Empresa genérica de R$ 50 mil x CDB",
+  "investimento": 50000,
+  "valorHora": 16.06,
+  "empate": [
+    {
+      "nome": "Base",
+      "horas": 45,
+      "cdi": 0.1365,
+      "cdbMes": 469.22,
+      "trabalho": 3140.0,
+      "lucroEmpate": 3609.22
+    },
+    {
+      "nome": "Taxa menor",
+      "horas": 45,
+      "cdi": 0.1265,
+      "cdbMes": 434.84,
+      "trabalho": 3140.0,
+      "lucroEmpate": 3574.84
+    },
+    {
+      "nome": "Meio período",
+      "horas": 22.5,
+      "cdi": 0.1365,
+      "cdbMes": 469.22,
+      "trabalho": 1570.0,
+      "lucroEmpate": 2039.22
+    },
+    {
+      "nome": "Sem contar seu trabalho",
+      "horas": 0,
+      "cdi": 0.1365,
+      "cdbMes": 469.22,
+      "trabalho": 0.0,
+      "lucroEmpate": 469.22
+    }
+  ],
+  "retorno": [
+    {
+      "anos": 2,
+      "lucroMensal": 5223.33
+    },
+    {
+      "anos": 3,
+      "lucroMensal": 4528.89
+    },
+    {
+      "anos": 5,
+      "lucroMensal": 3973.33
+    }
+  ],
+  "saida": [
+    {
+      "recuperado": 1,
+      "lucroMensal": 3609.22
+    },
+    {
+      "recuperado": 0.5,
+      "lucroMensal": 5692.55
+    },
+    {
+      "recuperado": 0,
+      "lucroMensal": 7775.89
+    }
+  ],
+  "inflacaoMes": 224.17,
+  "sobrevivencia5Anos": 0.373
+}

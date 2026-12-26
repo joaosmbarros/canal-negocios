@@ -1,0 +1,27 @@
+# Cap. 4 - Por que a rede segura
+# TELA: "Academias abertas em 2023: 53%. Em 2024: 54%." Rótulo: margem bruta caixa, vintages.
+# Fonte: release 4T25 (11/03/2026) e release 3T26 (04/11/2026).
+A primeira parte da resposta é que uma academia nova leva uns dois anos pra amadurecer, e a safra aberta em 2025 ainda fatura bem menos que uma madura. Já as abertas em 2023 estão em 53 por cento, acima das maduras. As de 2024, em 54, em parte porque pagam aluguel menor.
+
+# TELA: "Brasil 4T25: receita +17% | ticket +13% | base média das próprias +3%".
+# Fonte: release 4T25 (11/03/2026), Smart Fit Brasil.
+A segunda é o preço. No Brasil, no fim de 2025, a receita das academias cresceu 17 por cento. O ticket médio subiu 13 e a base de alunos das próprias subiu só 3, ou seja, quem puxou a conta foi o preço, não mais gente.
+
+# TELA: "Fit e Black: fidelidade de 12 meses, multa de 20% sobre o período restante. Smart: sem fidelidade."
+# Fonte: smartfit.com.br/planos, lido em 22/12/2026.
+E esse aumento só se sustenta porque o aluno tende a ficar: nos planos Fit e Black, a fidelidade é de 12 meses, e quem sai antes paga uma multa de 20 por cento sobre o que faltava.
+
+# TELA: "TotalPass: 12% da receita e 15% da frequência das próprias no Brasil (2025). Fora da base de alunos."
+# Fonte: release 4T25; call 4T25 (11/03/2026).
+A terceira parte é uma receita que nem entra na conta de alunos: o TotalPass já responde por 12 por cento da receita das próprias no Brasil, e por 15 por cento das visitas.
+
+# TELA: "capex por academia nova: R$ 5,9 mi (2024) → R$ 6,3 mi (2025)".
+# Fonte: release 4T25 (11/03/2026); inclui câmbio e inflação.
+Mas nada disso aparece na minha conta, que trava a mensalidade nos 130 reais. Se o preço continuar subindo, a sobra cresce, mas o outro lado também pesa: o custo por academia nova subiu de 5,9 milhões pra 6,3 num ano. E a própria empresa reconheceu, em setembro de 2025, que as maduras estavam um pouco piores em vendas e em cancelamentos, sem dar número.
+
+# TELA: "Queda de 15% nos alunos (hipótese do autor) → 2.423 alunos".
+# resultado.json (proxy-ebitda-31-7): cenarios.pessimista.volume = 2.422,5; sobraAlemDoCdb = 3.380,32; mesesRetorno = 97,99
+Pra medir o tamanho do risco, usei uma hipótese minha, de 15 por cento a menos de alunos. Depois da sede, a sobra além do CDB cai pra uns 3.400 reais por mês, e o dinheiro leva uns 8 anos pra voltar. Isso significa que uma queda de uns 17 por cento já zera a sobra. E eu ainda fui generoso, porque tratei a equipe como se encolhesse junto com os alunos, coisa que na vida real não acontece.
+
+# TELA: nota pequena, "O CDB é a régua de quem tem R$ 6,3 mi parados, não da Smart Fit."
+Uma ressalva justa: o CDB é a régua de quem tem 6,3 milhões parados, não a de uma empresa de capital aberto como a Smart Fit.

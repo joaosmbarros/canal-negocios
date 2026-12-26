@@ -1,0 +1,16 @@
+# Cap. 5 - A Selfit de perto
+# TELA: "Selfit, 2025. De cada R$ 1 que sobrou da operação (antes de juros e imposto), R$ 0,84 foram pra juros. Sobra da operação: R$ 88,8 mi | Juros (descontado o rendimento do caixa): R$ 74,6 mi | Lucro: R$ 7,2 mi".
+# Fonte: DF 2025 da Selfit (PwC, 27/03/2026), DRE consolidada. Termos técnicos: sobra da operação = resultado operacional (EBIT); juros = resultado financeiro líquido. 74.630 ÷ 88.822 = 84,0% (em milhares de reais).
+Em 2025, os juros estrangularam a Selfit. A operação até reagiu e tirou a empresa do vermelho, com lucro de 7,2 milhões, mas não resolveu: de cada real que sobrou antes de juros e imposto, 84 centavos foram embora pra pagar juros.
+
+# TELA: "Selfit, 2024. Juros = 142% da sobra da operação (R$ 45,9 mi sobre R$ 32,2 mi). Sem as despesas pontuais (R$ 18,9 mi): ~90%. Resultado: prejuízo de R$ 14,1 mi".
+# Fonte: DF 2025 da Selfit (comparativos de 2024). 45.866 ÷ 32.207 = 142,4%; 45.866 ÷ (32.207 + 18.862 = 51.069) = 89,8% (conta própria; exclui a linha inteira de outras despesas líquidas, R$ 15,4 mi dela detalhados na Nota 18 de 2024 como baixas, acordos, ajustes e revisões). Prejuízo de R$ 14,1 mi = 4,9% da receita líquida.
+E em 2024 tinha sido ainda pior. Mesmo tirando as despesas pontuais daquele ano, como baixas e acordos, os juros comeram uns 90 por cento da operação. Na conta cheia, passaram do que ela gerou e jogaram o ano pro prejuízo.
+
+# TELA: "Caixa e aplicações: R$ 166,9 mi (2024) → R$ 77,6 mi (2025). Contas dos próximos 12 meses acima do disponível: R$ 43,9 mi (2025). Nova emissão de debêntures, fev/2026: R$ 142,5 mi".
+# Fonte: DF 2025 da Selfit, Notas 4, 12 e eventos subsequentes. Capital circulante líquido 2025: −R$ 43,9 mi consolidado, "em decorrência, principalmente, de investimentos realizados no processo de expansão no último trimestre" (Nota 1); a 5ª emissão de debêntures, concluída em fev/2026 (R$ 142,5 mi, CDI + 2,05%), "contribuiu para o restabelecimento do capital circulante líquido positivo". Queda do caixa: 166,9 → 77,6 = −53,5%.
+O caixa mostra o outro lado. Em 2025, ele caiu mais da metade, e as contas dos próximos 12 meses passaram do que a empresa tinha disponível. Em fevereiro de 2026, ela se endividou mais, e esse dinheiro ajudou a fechar essas contas. A operação melhorou, mas o caixa ficou mais apertado. As duas leituras são verdadeiras.
+
+# TELA: "O que as demonstrações não mostram: alunos, receita por academia, margem por unidade, 2026."
+# Fonte: DF 2025 da Selfit (não divulga alunos nem ticket); matriz.md, seção 3.4 (alunos por unidade e retorno por loja só como meta ou afirmação da empresa).
+E tem o que a demonstração não mostra: número de alunos, receita ou margem por academia. E 2026 ainda não existe. Tudo que eu disse aqui é da empresa inteira.
