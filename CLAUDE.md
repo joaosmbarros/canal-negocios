@@ -17,9 +17,10 @@ Responda em português do Brasil.
 8. Nenhum episódio pode ser o mesmo roteiro com outros números: cada um traz um achado próprio.
 
 ## Fluxo
-pauta → pesquisa → portão da tese → viabilidade → roteiro-longo → leitor leigo e rubrica → video-longo
-Cada episódio fica em `episodios/<id>/`. Um capítulo por conversa quando a conversa pesar.
-Paradas com o autor: tema, tese (escolhida entre três), números e conclusão, arquitetura, roteiro inteiro com os laudos, custo da narração, vídeo final.
+pauta → pesquisa → portão da tese → conta, arquitetura e roteiro → leitor leigo → narração e vídeo
+Cada episódio fica em `episodios/<id>/`. São três conversas de trabalho (pesquisa; conta, arquitetura e roteiro; narração e vídeo) e dois testes em chat comum, fora do repositório (portão da tese e leitor leigo). A rubrica roda sozinha, em subagente, na conversa do roteiro. Prompts prontos em `.claude/prompts-por-etapa.md`.
+Paradas com o autor: tema, tese (escolhida entre três), arquitetura de uma página já com números e conclusão, roteiro inteiro com os laudos, custo da narração, abertura narrada, vídeo final.
+Ao fim de cada conversa de trabalho: gravar tudo na pasta do episódio e atualizar a nota dele em `.claude/memoria/`. Commit quando o autor pedir.
 Antes de pauta, roteiro ou narração, leia as notas de trabalho com o autor em `.claude/memoria/` (comece pelo README).
 
 ## Identidade visual

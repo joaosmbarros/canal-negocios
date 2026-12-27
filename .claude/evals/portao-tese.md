@@ -11,10 +11,13 @@ Roda depois da pesquisa e antes do Passo 1 do `roteiro-longo`. Evita escrever um
 
 ## Como executar
 1. Quem pesquisou propõe **3 teses diferentes** para o mesmo material, no formato acima.
-2. O avaliador recebe só este arquivo até o fim das perguntas e as três teses em ordem sorteada, sem saber qual é a preferida. Ele não lê a pesquisa nem as notas de trabalho.
-3. Prefira uma **conversa nova**, com as teses coladas. Um subagente aberto na mesma conversa pode receber junto as mensagens do autor e já saber o que foi reprovado. Se usar subagente, registre isso no laudo.
+2. Quem pesquisou grava `episodios/<id>/teste-tese.md` com a instrução abaixo, as sete perguntas e as três teses em ordem sorteada, sem dizer qual é a preferida.
+3. O autor cola esse arquivo em um **chat comum, fora do repositório**, para que o avaliador não receba as notas nem as opiniões dele. O laudo volta para a conversa do roteiro.
 4. Cada pergunta recebe `PASS`, `PASS com ressalva` ou `FAIL`, com o trecho que justifica. Ressalva precisa ser resolvida antes da arquitetura.
 5. O autor escolhe entre as que passaram. Se nenhuma passar, volte à pesquisa ou troque a pauta, em vez de seguir com a menos ruim.
+
+## Instrução para o avaliador
+Avalie três teses de vídeo para um público que não é da área de finanças. Para cada tese, responda às sete perguntas com `PASS`, `PASS com ressalva` ou `FAIL`, citando o trecho que justifica. Não reescreva as teses. No fim, diga quais passaram e o que falta resolver em cada uma.
 
 ## Perguntas (nenhuma pode ter `FAIL`)
 1. **Clareza:** quem nunca leu um balanço entende a pergunta sem explicação de nenhum termo?

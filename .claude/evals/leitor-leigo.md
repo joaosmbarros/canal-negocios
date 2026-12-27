@@ -1,8 +1,8 @@
-# Leitor leigo — roteiro inteiro, antes da rubrica
+# Leitor leigo — roteiro inteiro, depois da rubrica
 
-Mede se o vídeo interessa e se dá para entender. Roda em **subagente separado** que recebe apenas o texto falado (saída de `node scripts/contar-roteiro.mjs <arquivos> --texto`). Não entregue tese, arquitetura, pesquisa, rubrica nem o motivo do teste. Prefira uma conversa nova: um subagente da mesma conversa pode receber junto as mensagens do autor. Se usar subagente, registre isso no laudo.
+Mede se o vídeo interessa e se dá para entender. Roda em um **chat comum, fora do repositório**: o autor cola `episodios/<id>/teste-leigo.md`, que traz só a instrução abaixo e o texto falado. Não entregue tese, arquitetura, pesquisa, rubrica, critério nem o motivo do teste.
 
-## Instrução para o subagente
+## Instrução para o leitor
 Você gosta de vídeos sobre negócios no YouTube, mas não é da área de finanças. Leia o texto uma vez, na ordem, como quem ouve. Não leia mais nada e não suponha o que o autor quis dizer. Responda:
 
 1. **Pergunta:** depois do primeiro capítulo, qual pergunta você quer ver respondida? Se não houver, escreva "nenhuma".
@@ -12,7 +12,7 @@ Você gosta de vídeos sobre negócios no YouTube, mas não é da área de finan
 5. **Quem:** de quais pessoas ou empresas você se lembra, e o que cada uma queria ou arriscava.
 6. **Não entendi:** termos ou contas que você não acompanhou, com citação literal.
 
-## Critério (quem aplica é outro agente ou o autor)
+## Critério (aplicado na conversa do roteiro, com o laudo colado pelo autor)
 `FAIL` se ocorrer qualquer um destes:
 - a pergunta do item 1 é "nenhuma" ou diferente da pergunta que o vídeo responde;
 - o leitor fecharia o vídeo antes da metade das palavras (só pular para a frente é aviso, não reprova);
