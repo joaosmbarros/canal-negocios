@@ -40,7 +40,9 @@ Contas derivadas: só divida dois totais (ex.: alunos ÷ unidades) se ambos tive
 Resuma, com evidência real, o argumento mais forte de quem defende ou opera bem aquele modelo — para evitar roteiro raso ou enviesado.
 
 ### 6. Três teses para o portão
-Proponha 3 teses diferentes, no formato de `.claude/evals/portao-tese.md`. Pelo menos uma parte da história, e não dos números.
+Proponha 3 teses diferentes, no formato de `.claude/evals/portao-tese.md`. Pelo menos uma parte da história, e não dos números. Faça a "Conferência por quem pesquisou" e não diga qual tese você prefere.
+
+Grave também `episodios/<id>/teste-tese.md`, pronto para o autor colar em um chat comum: a "Instrução para o avaliador" e as sete perguntas de `portao-tese.md`, seguidas das três teses em ordem sorteada, sem pesquisa nem contexto. Não rode o portão nesta conversa.
 
 ### 7. Lacunas e decisões para o autor
 Liste tudo que não foi encontrado com fonte confiável (incluindo custo de saída, deságio de revenda ou ocupação real), propondo se deve ser buscado em outra base ou tratado explicitamente como simulação no cálculo.

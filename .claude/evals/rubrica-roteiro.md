@@ -2,12 +2,12 @@
 
 ## Como executar (obrigatório)
 - Rode sempre em **sessão limpa ou subagente separado** — quem escreveu o roteiro não pode dar o veredito.
-- Leia apenas: os arquivos avaliados (`roteiros/<id>-*.txt` ou `arquitetura.md`), `episodios/<id>/pesquisa.md` e a conta do episódio (`episodios/<id>/matriz.md` no Modo A, `episodios/<id>/resultado.json` no Modo B), `diretrizes-estilo.md` (item 15) e, para o Bloco D, o laudo do leitor leigo e a saída do contador.
-- Na `arquitetura.md`, avalie apenas os itens 1, 7, 9, 11 e 19, usando a ponte do gancho, o contraditório e o mapa dos capítulos. Os demais recebem `N/A`.
+- Leia apenas: os arquivos avaliados (`roteiros/<id>-*.txt` ou `arquitetura.md`), `episodios/<id>/pesquisa.md` e a conta do episódio (`episodios/<id>/matriz.md` no Modo A, `episodios/<id>/resultado.json` no Modo B), `diretrizes-estilo.md` (item 15) e, para o Bloco D, o laudo do leitor leigo, se já existir, e a saída do contador.
+- A arquitetura não passa por esta rubrica no fluxo normal: quem a aprova é o autor. Se ele pedir uma avaliação dela, use apenas os itens 1, 7, 9, 11 e 19, usando a ponte do gancho, o contraditório e o mapa dos capítulos. Os demais recebem `N/A`.
 - Cada item recebe apenas **`PASS`** ou **`FAIL`** (sem "parcial" nem nota de 0 a 10).
 - Todo `PASS` ou `FAIL` precisa vir acompanhado de **trecho literal** ou **contagem exata** que prove o resultado.
-- Antes da rubrica, rode `node scripts/contar-roteiro.mjs roteiros/<id>-*.txt` e o leitor leigo (`.claude/evals/leitor-leigo.md`). Os resultados entram como prova do Bloco D.
-- **Critério de liberação para narração:** zero `FAIL` nos itens marcados com **[CRÍTICO]** e no máximo 1 `FAIL` nos demais.
+- Antes da rubrica, rode `node scripts/contar-roteiro.mjs roteiros/<id>-*.txt`. O leitor leigo vem depois da rubrica, e o item 17 fica `PENDENTE` até o laudo chegar.
+- **Critério de liberação para narração:** item 17 fechado, zero `FAIL` nos itens marcados com **[CRÍTICO]** e no máximo 1 `FAIL` nos demais.
 
 ---
 

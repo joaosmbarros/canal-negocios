@@ -5,12 +5,14 @@ description: Planeja a arquitetura e escreve o roteiro de um vídeo longo (8 a 1
 Leia `.claude/linha-editorial.md`, `references/referencia-roteiro.md` e `references/diretrizes-estilo.md` antes de planejar ou escrever qualquer capítulo. Use como únicas fontes de fatos e números o `episodios/<id>/pesquisa.md` e a conta do episódio (`matriz.md` no Modo A, `resultado.json` no Modo B). Abaixo, "a conta" é esse arquivo.
 
 ## Antes do Passo 1
-A tese precisa ter passado no portão `.claude/evals/portao-tese.md` e sido escolhida pelo autor. Sem isso, rode o portão primeiro.
+A tese precisa ter passado no portão `.claude/evals/portao-tese.md` e sido escolhida pelo autor. Sem isso, entregue `episodios/<id>/teste-tese.md` para ele colar em um chat comum e espere. Não rode o portão nesta conversa. Resolva as ressalvas do laudo antes da arquitetura.
+
+Se a conta do episódio ainda não existir, faça-a agora com a skill `viabilidade`. Os números e a conclusão proposta entram na arquitetura, em uma aprovação só.
 
 ## Fluxo obrigatório em 2 passos (não pule o Passo 1)
 
 ### Passo 1 — Arquitetura (`roteiros/<id>-arquitetura.md`)
-Antes de escrever uma linha de narração, entregue ao autor apenas a planta do vídeo e **espere aprovação**:
+Antes de escrever uma linha de narração, entregue ao autor apenas a planta do vídeo, em cerca de uma página, com os números principais e a conclusão proposta, e **espere aprovação**:
 1. **Tese com tensão (1 frase):** qual crença popular os fatos derrubam, ou quais dois interesses não cabem juntos, e qual mecanismo explica isso.
 2. **Ponte do gancho (1 frase):** explique como a cena inicial leva causalmente à pergunta do vídeo. Se for possível apagar a primeira frase sem quebrar o sentido da segunda, troque a cena.
 3. **Alvo de duração e volume:** padrão de **8 a 12 min** (1.200 a 1.700 palavras faladas, ~7.500 a 10.500 caracteres sem linhas `#`). Só faça formato menor se o autor pedir explicitamente.
@@ -45,5 +47,7 @@ Releia apenas o texto falado (ignorando linhas `#`) e confira:
 3. Todas as lacunas/estimativas estão marcadas como hipótese ou simulação.
 4. A abertura passa no teste de exclusão (apagar a primeira frase quebra a ligação com a segunda) e o texto cumpre `references/diretrizes-estilo.md` (sem jargão evitável, sumário do que virá, dois-pontos catafórico ou antítese de efeito).
 5. Rode `node scripts/contar-roteiro.mjs roteiros/<id>-*.txt` e informe ao autor palavras, caracteres e valores por capítulo e no total. Se o orçamento de números falhar, corte antes de entregar.
-6. Rode o leitor leigo (`.claude/evals/leitor-leigo.md`) e depois a rubrica (`.claude/evals/prompt.md`) no roteiro inteiro, cada um em um subagente separado, e entregue o laudo junto com o texto. Nada é narrado antes de o autor aprovar o roteiro inteiro.
-7. Com o roteiro aprovado, sugira gerar **primeiro apenas a abertura** (`npm run narrar -- <id>-1-abertura`) para ouvir o ritmo.
+6. Rode a rubrica (`.claude/evals/prompt.md`) no roteiro inteiro, em um subagente que recebe só os arquivos indicados nela. O item 17 fica pendente. Corrija os `FAIL` de frase, número ou fonte e rode de novo uma vez. `FAIL` de tese ou estrutura (itens 1, 7, 9, 11, 19 e 20) vai para o autor antes de reescrever.
+7. Grave `episodios/<id>/teste-leigo.md`, pronto para colar: a "Instrução para o leitor" de `.claude/evals/leitor-leigo.md` e o texto falado (`contar-roteiro.mjs --texto`), sem critério, tese ou contexto. Entregue ao autor o roteiro, o laudo da rubrica e esse arquivo, e espere o laudo do leitor leigo. Não rode o leitor leigo nesta conversa.
+8. Com o laudo do leitor leigo, aplique o critério e feche o item 17. Se o roteiro mudar além de frases soltas, repita os dois testes. Nada é narrado antes de o autor aprovar o roteiro inteiro.
+9. Com o roteiro aprovado, sugira gerar **primeiro apenas a abertura** (`npm run narrar -- <id>-1-abertura`) para ouvir o ritmo.
