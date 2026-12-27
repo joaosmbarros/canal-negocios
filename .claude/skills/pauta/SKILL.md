@@ -10,6 +10,9 @@ Leia `.claude/linha-editorial.md` antes de propor temas. Para cada ideia, declar
 O autor aprovou as pautas de 27/12/2026 (`pauta.md`) e quer que as próximas sigam aquele padrão. Use-as como modelo, sem repetir os temas.
 - **Busque casos reais e atuais** antes de escrever qualquer ideia, e abra pelo menos uma matéria de cada candidata. Não proponha a partir de manchete nem de memória.
 - **Cada ideia precisa ter:** uma marca ou situação que o público reconhece, acontecimentos com data, alguém com algo a perder e dois lados com argumento.
+- **Busque em português e inglês**, mais o idioma do país de origem quando a empresa for estrangeira (ex.: espanhol para o Oxxo, francês para o BlaBlaCar).
+- **Empresa estrangeira só entra com ligação direta com o Brasil:** opera aqui, disputa mercado aqui ou muda a vida de um negócio daqui. O vídeo é sobre essa ligação.
+- **Veja no YouTube se o tema já está batido.** Procure pelo título e anote os vídeos longos recentes em português com mais visualizações. Tema repetido só vale com um ângulo que eles não trataram.
 - **Confira quando o fato aconteceu.** Matéria nova pode requentar caso antigo.
 
 ## Critério de corte (descarte antes de listar)

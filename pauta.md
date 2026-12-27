@@ -4,10 +4,12 @@ Atualizado em 27/12/2026. Nenhuma foi para a pesquisa ainda. Os fatos vêm de bu
 
 | Pauta | Melhor janela | Situação |
 |---|---|---|
-| Oxxo | Janeiro, antes do balanço anual da Femsa (em 2026 saiu no fim de fevereiro) | Sugerida para o início de janeiro |
+| **BlaBlaCar** | Janeiro, por causa das viagens de férias e da cobrança recém-lançada | **Sugerida para o início de janeiro** |
+| Oxxo | Janeiro, antes do balanço anual da Femsa (em 2026 saiu no fim de fevereiro) | Reserva para janeiro |
 | Mercadinho de condomínio | Qualquer mês; janeiro ajuda, por ser época de planos de negócio | Falta achar um dono que conte o caso |
 | Cacau Show | Fim de fevereiro a meados de março, antes da Páscoa (28/03/2027) | Exige mais cuidado com acusações |
 | Guerra do delivery | Logo depois de uma decisão nova, no Cade ou na Justiça | Muda toda semana |
+| Canetas emagrecedoras | Sem data | Tema batido; só com outro ângulo |
 
 ## 1. Oxxo: o mercadinho de toda esquina que ainda não se paga
 - **Título:** O Oxxo está em toda esquina. Por que ainda perde dinheiro?
@@ -49,3 +51,23 @@ Atualizado em 27/12/2026. Nenhuma foi para a pesquisa ainda. Os fatos vêm de bu
 - **A conferir:** taxas em vigor; quem paga o desconto; situação dos processos no TJ-SP e no Cade; um restaurante que ganhou e um que saiu dos apps.
 - **Risco:** envelhece rápido. Em dezembro houve decisão a favor da 99Food, e a Keeta disse que vai recorrer.
 - **Fontes:** [Central do Varejo](https://centraldovarejo.com.br/delivery-de-comida-ja-responde-por-mais-de-um-quarto-das-vendas-do-food-service/) · [E-Commerce Brasil](https://www.ecommercebrasil.com.br/noticias/keeta-x-99food-justica-valida-clausula-que-limita-restaurante-a-dois-apps) · [Conjur, 22/12/2026](https://conjur.com.br/2026-dez-22/drible-em-ordem-do-tj-sp-reacende-guerra-de-deliverys/)
+
+## 5. BlaBlaCar: dez anos de carona sem cobrar (ideia do autor)
+- **Título:** O BlaBlaCar passou 10 anos sem cobrar. Quem paga a conta agora?
+- **Alternativa para busca:** Como o BlaBlaCar ganha dinheiro?
+- **Thumb:** um carro com quatro passageiros e uma etiqueta de preço no banco vazio.
+- **Crença × tensão:** muita gente acha que o aplicativo sempre ficou com uma parte da carona. A empresa entrou no Brasil em 2015, vendia passagens de ônibus e só começou a cobrar pelas caronas em 2025. As duas primeiras tentativas falharam porque o passageiro combinava tudo por fora.
+- **Unidade e modo:** 1 carona. Modo A.
+- **Gancho:** "Você marca uma carona pelo aplicativo, encontra um desconhecido no posto, divide a gasolina e paga no Pix, direto para o motorista. Durante dez anos, a empresa que juntou vocês dois não ficou com nada dessa carona. Agora ela quer cobrar, e na primeira vez que tentou, os passageiros sumiram do aplicativo para combinar por fora. Como se ganha dinheiro com gente que pode fechar negócio sem você?"
+- **A conferir:** quem paga hoje e quanto (15% por viagem ou assinatura); quanto vem do ônibus; situação das ações em Minas Gerais e no Paraná; o que a verificação de identidade garante de fato. Comparar com a França e com a Buser ou a ClickBus. Dados assimétricos: a empresa é fechada, e o faturamento global mais recente que achei é de 2023.
+- **Risco:** as fontes divergem sobre o número de usuários (20, 25 ou 28 milhões) e sobre qual é o maior mercado, Brasil ou Índia. Na segurança, relatar o que a empresa faz e os problemas noticiados, sem garantir que é seguro. Há disputa judicial em andamento sobre carona e transporte clandestino.
+- **YouTube (27/12/2026):** a busca traz vídeos para motorista sobre renda extra (até 62 mil visualizações). Sobre o modelo da empresa, só apareceu um Short com 642.
+- **Fontes:** [Le Ticket, em francês, 11/01/2026](https://www.le-ticket.fr/sur-la-route-de-blablacar-au-bresil-10-ans-de-trajet-pour-connaitre-finalement-le-succes/148689/) · [Times Brasil](https://timesbrasil.com.br/empresas-e-negocios/blablacar-mira-crescimento-de-receitas-com-assinaturas-e-passagens-de-onibus-no-brasil/) · [NeoFeed](https://neofeed.com.br/startups/blablacar-vira-a-chave-e-acelera-busca-por-receitas-no-brasil/) (não abriu na íntegra) · [Latam Republic, em inglês](https://www.latamrepublic.com/usd-2b-carpooling-platform-blablacar-accelerates-monetization-in-brazil/) · [Rede 98, disputa em Minas](https://rede98.com.br/noticias/minas-gerais/da-carona-ao-transporte-clandestino-caso-blablacar-expoe-limites-da-legislacao/) · [Diário do Transporte, Viação Santa Cruz](https://diariodotransporte.com.br/2026/11/05/santa-cruz-lanca-programa-de-valorizacao-do-transporte-rodoviario-aciona-justica-contra-caronas-clandestinas-e-defende-politicas-publicas-para-fortalecer-linhas-regulares/)
+
+## 6. Canetas emagrecedoras e o negócio da comida (ideia do autor, em espera)
+- **Proposta original:** O Ozempic vai quebrar o iFood?
+- **Por que esperar:** o tema está batido. Um vídeo de 27 minutos em português, "A caneta emagrecedora que está quebrando indústrias" (Rodrigo Góes), tinha 1,4 milhão de visualizações em três meses, e há vários outros sobre McDonald's e fast food.
+- **Problema na tese:** a receita do iFood cresceu 20% entre abril e setembro de 2026, e o prejuízo é atribuído à disputa com 99Food e Keeta. Não achei dado que ligue as canetas a uma queda do aplicativo.
+- **O que existe:** pesquisa do Instituto Locomotiva em que 56% dos lares com usuários dizem ter reduzido delivery e fast food.
+- **Ângulo a testar:** o rodízio. Quem come menos e paga o preço cheio pode aumentar o lucro da casa, ou deixar de ir. É hipótese, sem fonte ainda.
+- **Cuidado:** falar de negócio, sem orientação sobre o remédio.
