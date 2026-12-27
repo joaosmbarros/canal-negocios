@@ -1,11 +1,11 @@
 # Pautas
 
-Atualizado em 27/12/2026. Nenhuma foi para a pesquisa ainda. Os fatos vêm de buscas rápidas e precisam ser conferidos no dossiê.
+Atualizado em 27/12/2026. **Escolhida para a pesquisa: BlaBlaCar (episódio 003).** O Oxxo vem em seguida. Os fatos vêm de buscas rápidas e precisam ser conferidos no dossiê.
 
 | Pauta | Melhor janela | Situação |
 |---|---|---|
-| **BlaBlaCar** | Janeiro, por causa das viagens de férias e da cobrança recém-lançada | **Sugerida para o início de janeiro** |
-| Oxxo | Janeiro, antes do balanço anual da Femsa (em 2026 saiu no fim de fevereiro) | Reserva para janeiro |
+| **BlaBlaCar** | Janeiro, por causa das viagens de férias e da cobrança recém-lançada | **Escolhida: episódio 003** |
+| Oxxo | Janeiro, antes do balanço anual da Femsa (em 2026 saiu no fim de fevereiro) | Próxima da fila |
 | Mercadinho de condomínio | Qualquer mês; janeiro ajuda, por ser época de planos de negócio | Falta achar um dono que conte o caso |
 | Cacau Show | Fim de fevereiro a meados de março, antes da Páscoa (28/03/2027) | Exige mais cuidado com acusações |
 | Guerra do delivery | Logo depois de uma decisão nova, no Cade ou na Justiça | Muda toda semana |
