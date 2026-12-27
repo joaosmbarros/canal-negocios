@@ -74,7 +74,8 @@ Verifique se cada frase acrescenta informação, desenvolve um argumento ou cont
 O resultado deve apresentar densidade informacional, continuidade sintática, naturalidade linguística e coerência argumentativa, sem teatralizar informações ou recorrer a artifícios estilísticos para conferir importância ao conteúdo.
 
 ## Adaptação para narração falada (YouTube)
+- **No roteiro, anúncio e suspense são permitidos quando cumprem o que prometem.** O texto pode dizer a pergunta do vídeo em até três frases depois do gancho e antecipar que um fato vai mudar a história, se o fato vier logo em seguida. O vídeo mantém uma pergunta em aberto e a responde aos poucos, sem esconder o que o espectador precisa para entender o trecho.
 - Perguntas reais de um cético (objeções que movem o episódio) continuam permitidas; proíbem-se apenas perguntas retóricas decorativas seguidas de auto-resposta imediata ("Você sabe por quê? Porque...").
 - Mantenha português falado sóbrio e fluido: sem rigidez burocrática e sem forçar informalidade artificial ("né?", "pra", "pro" em excesso).
-- Não anuncie o que o vídeo vai fazer ("vou mostrar", "vou fazer essa conta separando dado de estimativa"). Apresente o dado e marque a estimativa apenas no ponto em que ela entra.
+- Continuam proibidos o sumário do que virá ("primeiro a margem, depois os juros"), o anúncio de método ("vou fazer essa conta separando dado de estimativa") e o suspense vazio ("e tem um detalhe"). Marque a estimativa apenas no ponto em que ela entra.
 - Descreva o efeito prático em português comum em vez de usar jargão financeiro ou corporativo (ex.: "garantir a receita por mais tempo" em vez de "receita mensal recorrente"; traduza ou substitua termos como "churn", "capex" e "G&A").

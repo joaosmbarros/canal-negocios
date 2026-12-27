@@ -7,7 +7,7 @@ Use este arquivo para calibrar **mecanismo narrativo e cadência em português f
 ### Abertura ancorada em experiência real (não em tese abstrata)
 - *Modern MBA (locadoras):* começa em 2ª pessoa descrevendo uma irritação universal (pousar, esperar 30 min na fila, ouvir oferta de seguro duplicado, descobrir cobrança extra depois) antes de falar um único número financeiro. Só depois desloca a culpa: o problema não é ganância do atendente, é matemática do modelo.
 - *PolyMatter (McDonald's):* parte de uma observação simples de recessão (fast food vende mais quando a renda cai) para quebrar a expectativa com um número de balanço que não combina com restaurante (US$ 39 bi em imóveis, 64% da receita de franquia vindo de aluguel).
-- **Regra para o canal:** entre na cena concreta ou na conta que dói. Só depois apresente a tese.
+- **Regra para o canal:** entre em uma cena concreta ou em uma situação que o espectador reconhece como sua. Os números e a tese vêm depois.
 
 ### Escada de objeções (*Objection Loops*)
 - Em vez de despejar explicações em ordem de livro, antecipe a dúvida exata que nasce na cabeça de um espectador cético:
@@ -22,6 +22,24 @@ Use este arquivo para calibrar **mecanismo narrativo e cadência em português f
 ### Analogia repetível + fechamento em tensão
 - O *Modern MBA* resume um balanço inteiro em imagens imediatas ("carro parado = assento de avião vazio", dívida colateralizada = "chamada de margem") e fecha com uma ironia que resume o vídeo ("quando você não possui nada, não controla nada").
 - O *PolyMatter* fecha deixando uma pergunta estratégica em aberto.
+
+### Três formatos escolhidos pelo autor (27/12/2026)
+- **Dilema de uma empresa** (*InvestNews, "De queridinha do mercado a alvo de intervenção"*): abre com passageiros andando nos trilhos, diz quem é a responsável e opõe dois lados, o investidor satisfeito e o passageiro mal atendido. Conta em ordem o que a empresa queria, o que deu errado e o que ela conseguiu em outra frente. O melhor argumento a favor dela aparece no meio, e a crise maior fica para o fim (80% a 85% do texto). Fecha no problema que falta resolver.
+- **Queda com motivos** (*Company Man, "Wendy's - The Rise and Fall?"*): abre em uma marca que todos conhecem e no que a tornou famosa. O fato novo chega cedo (9%), seguido dos sinais da queda e de uma ressalva para não exagerar. Depois vêm cinco motivos, cada um com um caso próprio. Um deles é uma tentativa que falha repetidas vezes ao longo de 40 anos.
+- **Gente que vive disso** (*Marcelo Baccarini, "O restaurante que cozinha pras câmeras"*): apresenta várias pessoas em frases curtas, cada uma com uma curiosidade e um resultado em dinheiro, e só então faz a pergunta. Cada pessoa mostra o que faz, quanto ganha e o que isso custa a ela. Depende de entrevista. No nosso canal, serve com histórias já publicadas, citadas na fala.
+
+**Medidas com `contar-roteiro.mjs` (transcrições enviadas pelo autor, que não ficam no repositório):**
+
+| | Valores por 1.500 palavras | Maior concentração em 250 palavras | Frase mediana |
+|---|---|---|---|
+| Company Man | 15 | 5 | 20 palavras |
+| InvestNews | 23 | 9 | 18 palavras |
+| Marcelo Baccarini (entrevistas) | 36 | 17 | 7 palavras |
+| 002 reprovado | 66 | 17 | 13 palavras |
+
+**O que há em comum:** um nome conhecido ou uma pessoa nos primeiros segundos; um motivo para se importar antes de qualquer conta; números que dão tamanho a um acontecimento, sem ensinar a calcular; a crise ou o custo mostrados por fatos com data. Nenhum explica termo contábil.
+
+**O que não copiar:** pedir inscrição ou comentário no meio, usar informação falsa como isca para corrigir depois (um entrevistado do Baccarini defende isso) e somar assuntos soltos em torno do tema.
 
 ---
 

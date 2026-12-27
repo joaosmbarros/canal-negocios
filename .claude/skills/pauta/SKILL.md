@@ -21,6 +21,6 @@ Leia `.claude/linha-editorial.md` antes de propor temas. Para cada ideia, declar
 ## Formato obrigatório de cada ideia
 1. **Título (home do YouTube)** + **Ideia de thumbnail** (1 frase visual curta).
 2. **Crença comum vs. tese real:** o que o público acha que explica o resultado e qual mecânica financeira ou incentivo contradiz isso.
-3. **Unidade de análise + modo (`modelo` ou `investimento`):** qual conta ou unidade ancora o vídeo (ex.: 1 pedido, 1 ciclo, 1 loja, 1 contrato de franquia) ou qual recorte comparativo entre players será usado no Modo A.
+3. **Unidade de análise + modo (`modelo` ou `investimento`):** qual conta ou unidade ancora o vídeo (ex.: 1 pedido, 1 ciclo, 1 loja, 1 contrato de franquia) ou, no Modo A, qual recorte comparativo entre players será usado e qual unidade concreta (ex.: 1 loja) vai explicá-lo.
 4. **Gancho dos primeiros 30 s:** escrito em fala corrida (sem saudação e sem picar em frases curtas com ponto), partindo de uma cena ou dor concreta até a pergunta central.
-5. **O que a pesquisa precisa provar:** indique pelo menos 1 termo contratual/taxa real para checar, 1 fonte primária esperada e 2 exemplos reais/marcas para comparar (um que sustentou e um que sofreu/fechou). Indique se os players têm transparência simétrica (balanço/CVM para todos) ou assimétrica (apenas um aberto e os demais via imprensa/release comercial).
+5. **O que a pesquisa precisa provar:** indique pelo menos 1 termo contratual/taxa real para checar, 1 fato central para conferir em uma segunda busca e 2 exemplos reais/marcas para comparar (um que sustentou e um que sofreu/fechou). Indique se os players têm transparência simétrica (balanço/CVM para todos) ou assimétrica (apenas um aberto e os demais via imprensa/release comercial).

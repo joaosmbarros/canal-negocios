@@ -7,6 +7,6 @@ description: Gera narração e vídeo 16:9 em Remotion a partir do roteiro aprov
 - Modelo de cena em `src/composicoes.tsx`; registre o episódio em `src/Root.tsx`. Confira as APIs na documentação atual antes de usar algo novo.
 
 - 1920 x 1080, 30 fps.
-- Narrar um capítulo por vez, só com pedido do autor; ele ouve antes da montagem.
-- Cenas presas à fala; texto, contas e gráficos na tela lendo o `resultado.json`.
+- Narrar só depois de o roteiro inteiro passar na rubrica e ser aprovado pelo autor. Comece pela abertura, que ele ouve antes do resto. Cada geração depende de um pedido explícito.
+- Cenas presas à fala; texto, contas e gráficos na tela lendo a conta do episódio (`matriz.md` no Modo A, `resultado.json` no Modo B).
 - Conferir pela folha de miniaturas antes do render completo.

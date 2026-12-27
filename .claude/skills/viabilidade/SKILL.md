@@ -17,7 +17,7 @@ Antes de começar, defina o modo do episódio (registrado no topo de `pesquisa.m
    - Transparência pública (registro CVM/balanço auditado vs. imprensa vs. marketing/diretório).
    - Números unitários/financeiros *quando houver dado comparável*; se só um player abrir balanço, marque expressamente a assimetria em vez de preencher lacunas com estimativas frágeis.
    - Eventos de risco documentados (disputa societária/franquia, cláusulas abusivas, RJ, troca de controle).
-2. **Cálculo de apoio (opcional):** rode `calcular.mjs` apenas se uma rede tiver dado primário suficiente para ilustrar um mecanismo específico (ex.: margem bruta da unidade × proxy EBITDA da empresa, ou impacto da queda de alunos). Se usar `calcular.mjs` como apoio, não trate o resultado vs. CDB como tema principal do vídeo.
+2. **Cálculo de apoio (opcional):** rode `calcular.mjs` apenas se uma rede tiver dado suficiente, com origem anotada, para ilustrar um mecanismo específico (ex.: margem bruta da unidade × proxy EBITDA da empresa, ou impacto da queda de alunos). Se usar `calcular.mjs` como apoio, não trate o resultado vs. CDB como tema principal do vídeo.
 3. Ao entregar ao autor, destaque em 3 linhas: (1) quem assume o capital/risco em cada modelo, (2) a assimetria de transparência (dado auditado × marketing/imprensa) e (3) quais lacunas impedem comparação numérica direta.
 
 ---
