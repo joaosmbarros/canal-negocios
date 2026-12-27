@@ -1,18 +1,20 @@
 ---
 name: ep003-blablacar
-description: "Episódio 003 será sobre o BlaBlaCar, para janeiro de 2027; próximo passo é a pesquisa. Oxxo fica para depois"
+description: "Episódio 003 (BlaBlaCar), para janeiro de 2027: pesquisa pronta; falta o autor rodar o portão e escolher a tese"
 metadata:
   type: project
 ---
 
-Em 27/12/2026 o autor escolheu o BlaBlaCar como próximo vídeo, para sair em janeiro de 2027, e o Oxxo como o seguinte. A ideia do BlaBlaCar é dele. O ponto de partida é a seção 5 de `pauta.md`, com gancho, riscos e fontes.
+Em 27/12/2026 o autor escolheu o BlaBlaCar como próximo vídeo, para sair em janeiro de 2027, e o Oxxo como o seguinte. A ideia do BlaBlaCar é dele (seção 5 de `pauta.md`).
 
-**Próximo passo:** usar a skill `pesquisa` e gravar em `episodios/003-blablacar/pesquisa.md`. Começar pela linha do tempo e pelos personagens. Terminar com três teses para o portão (`.claude/evals/portao-tese.md`), e o autor escolhe.
+**Estado (27/12/2026):** pesquisa pronta em `episodios/003-blablacar/pesquisa.md`, com três teses e a conferência por quem pesquisou. `teste-tese.md` está pronto para colar, em ordem sorteada: Tese 1 = B (cobrança contra a defesa na Justiça), Tese 2 = A (dez anos sem cobrar), Tese 3 = C (cobrar de quem pode combinar sem você). Fato central conferido: sem cobrança até 2024; em 2025 a cobrança começou pelo motorista (assinatura de R$ 19,90 ou 15%), depois de tentativas com o passageiro que falharam. Correção à pauta: só a segunda tentativa falhou pelo pagamento por fora.
 
-**Cuidados:**
-- Abrir a matéria do NeoFeed, que falhou na busca da pauta.
-- Resolver ou declarar as divergências: número de usuários (20, 25 ou 28 milhões) e maior mercado (Brasil ou Índia).
-- Mostrar os dois lados da disputa entre carona e transporte irregular, sem prever o resultado. Não garantir que o serviço é seguro.
-- O autor ainda não disse se já usou o aplicativo. Perguntar antes de escrever em primeira pessoa (regra 5 do CLAUDE.md).
+**Próximo passo:** o autor cola `teste-tese.md` num chat comum e escolhe entre as teses que passarem. Depois, a conversa de conta, arquitetura e roteiro (`.claude/prompts-por-etapa.md`), com o laudo colado.
 
-**É o piloto das regras novas.** A rubrica foi ajustada olhando só para o 002 e um vídeo do InvestNews, então pode errar. Rodar o portão, o leitor leigo e a rubrica em conversa nova: os subagentes da mesma conversa receberam junto as opiniões do autor. Se o autor discordar do laudo, corrigir a regra. Ligado a [[roteiro-inteiro-antes-de-narrar]] e [[pautas-como-o-autor-quer]].
+**Pendências:**
+- Perguntar se o autor já usou o aplicativo, antes de qualquer primeira pessoa (regra 5). Se tiver o app, conferir quem paga hoje: o O Globo diz que a cobrança vale só para "alguns grupos".
+- Promessa de cobrança de 2015 só vista na busca; o resultado da cobrança e a receita do Brasil não são públicos.
+- A tese B depende de uma interpretação do canal (assinatura x defesa de "sem lucro") e precisa do número dos processos; a C, de número da Alemanha.
+- Mostrar os dois lados da disputa com as viações, sem prever o resultado nem garantir segurança.
+
+É o piloto do [[fluxo-curto]]: etapa que não mudar nada aqui é candidata a sair. Ligado a [[roteiro-inteiro-antes-de-narrar]] e [[pautas-como-o-autor-quer]].

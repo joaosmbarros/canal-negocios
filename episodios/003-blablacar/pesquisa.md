@@ -113,37 +113,49 @@ Combinar uma carona num grupo de WhatsApp ou de faculdade e acertar a gasolina n
 
 ## 6. Três teses para o portão
 
-Formato de `.claude/evals/portao-tese.md`. Não rodei o portão aqui: a nota de trabalho do 003 pede que ele rode **numa conversa nova**, com as teses coladas em ordem sorteada.
+Formato de `.claude/evals/portao-tese.md` (até 90 palavras por tese). O portão roda em chat comum, com `teste-tese.md`; não foi rodado aqui. A ordem nesse arquivo foi sorteada (Tese 1 = B, Tese 2 = A, Tese 3 = C).
 
-### Tese A — a história da cobrança (parte dos acontecimentos)
-- **Pergunta do vídeo:** Por que o BlaBlaCar levou dez anos para cobrar pelas caronas no Brasil?
-- **Quem quer o quê:** a empresa quer que o Brasil dê dinheiro; atrapalha o passageiro que pega o contato e paga no Pix por fora; se falhar, o maior mercado dela segue sem receita.
-- **O que acontece:** promete cobrar do passageiro em 2015, 2020 e 2022; testa e o passageiro some; vira a cobrança para o motorista.
-- **Virada:** no começo o espectador acha que o problema é o passageiro não querer pagar; depois do *bypass*, entende que quem ganha com a carona aqui é o motorista.
-- **Resposta:** ela só conseguiu cobrar quando passou a cobrar de quem depende do app para encher o carro.
+### Tese A — a história da cobrança
+- **Pergunta do vídeo:** Por que o BlaBlaCar não cobrou no Brasil por dez anos?
+- **Quem quer o quê:** A empresa quer receita no Brasil; atrapalha o passageiro que paga o motorista por fora; se falhar, segue sem receita.
+- **O que acontece:** Promete cobrar do passageiro três vezes; ele fecha por fora; ela passa a cobrar do motorista.
+- **Virada:** No começo o espectador acha que o passageiro não quer pagar; depois do teste fracassado, passa a achar que quem ganha é o motorista.
+- **Resposta:** Cobrava de quem dispensa o app após o contato; conseguiu ao cobrar quem depende dele para lotar o carro.
 
-### Tese B — a cobrança contra a defesa (conflito jurídico)
-- **Pergunta do vídeo:** Se o motorista de carona não pode lucrar, por que o BlaBlaCar cobra uma mensalidade dele?
-- **Quem quer o quê:** a empresa precisa de receita e diz na Justiça que a carona não dá lucro; as viações querem provar que é transporte clandestino; o motorista arrisca multa de quase R$ 6 mil.
-- **O que acontece:** a juíza do Paraná suspende o app dizendo que ele "cobra pelo serviço"; o app volta; meses depois, lança assinatura para o motorista frequente.
-- **Virada:** no começo parece briga de ônibus contra aplicativo; depois da assinatura, o espectador vê que o jeito de ganhar dinheiro toca justamente o ponto que os tribunais examinam.
-- **Resposta:** a empresa aposta que dá para cobrar do motorista sem que ele vire profissional aos olhos da Justiça. Até agora venceu, mas o mérito não foi julgado.
-- *Cuidado:* a ligação entre a assinatura e o risco jurídico é interpretação do canal. Mostrar os dois lados e não prever o resultado.
+### Tese B — a cobrança contra a defesa na Justiça
+- **Pergunta do vídeo:** Se carona não pode dar lucro, por que o BlaBlaCar cobra do motorista?
+- **Quem quer o quê:** A empresa quer receita, mas defende na Justiça que carona não dá lucro; se perder para viações, sai de estados.
+- **O que acontece:** Juíza tira o app do ar no Paraná; ele volta; depois surge assinatura para motorista frequente.
+- **Virada:** No começo o espectador acha que é ônibus contra aplicativo; depois da assinatura, passa a achar que a empresa contradiz sua defesa.
+- **Resposta:** Quem ganha é o motorista frequente; ela aposta que cobrar dele não o profissionaliza, e vem vencendo na Justiça.
 
-### Tese C — como cobrar de quem pode fechar negócio sem você (mecanismo, com Alemanha e Índia)
-- **Pergunta do vídeo:** Como se cobra de duas pessoas que podem combinar tudo sem você?
-- **Quem quer o quê:** a empresa quer ficar com uma parte da carona; motorista e passageiro só precisam dela para se achar; se ela apertar, eles saem.
-- **O que acontece:** na Alemanha, em 2016, ela trava o contato, obriga o pagamento pelo app e usuários migram para sites gratuitos; no Brasil, libera o contato e perde a carona; então para de tentar segurar o pagamento e cobra do motorista; na Índia, nem tenta.
-- **Virada:** no começo o espectador acha que o app ganha cobrando na hora do pagamento; depois, vê que no Brasil ela desistiu do pagamento e cobra pelo acesso aos passageiros.
-- **Resposta:** cobrando de quem mais perde se sair, o motorista frequente, e não de quem só usa de vez em quando.
-
-**Minha leitura (o autor decide):** A tem a história mais limpa e responde direto ao título da pauta. B tem o conflito mais forte e é a mais original, mas exige mais cuidado jurídico. C é a mais "estudo de caso" à moda das referências e reaproveita A, mas depende do caso alemão, que não tem número de usuários perdidos. Uma combinação possível é A como espinha, com o Paraná (B) entrando como objeção e a Alemanha (C) como comparação.
+### Tese C — como cobrar de quem pode combinar sem você
+- **Pergunta do vídeo:** Como cobrar de duas pessoas que podem se acertar sem você?
+- **Quem quer o quê:** O BlaBlaCar quer parte de cada carona; os dois lados só precisam dele para se achar; se apertar, saem.
+- **O que acontece:** Na Alemanha, trava o contato e parte dos usuários vai para sites grátis; no Brasil, libera o contato e perde a carona; então cobra do motorista.
+- **Virada:** No começo o espectador acha que ela fica com parte do pagamento; depois que desiste disso, passa a achar que vende acesso a passageiros.
+- **Resposta:** Cobrando de quem mais perde se sair: o motorista frequente.
 
 ### Conferência por quem pesquisou
-- Fato central passou pela segunda busca: **sim** (seção 4.1).
-- Ligação de causa: o *bypass* como motivo da virada para o motorista tem fonte (Le Ticket e IKXO, relato da empresa `[atribuir]`). A ligação entre assinatura e risco jurídico (tese B) **é interpretação** e está escrita assim.
-- Fora de um ano só: a história cobre 2015–2026; a cobrança em si tem só um ano e meio de vida, e o resultado dela não é público. Dizer isso no vídeo.
-- Mudança desde a pauta: a pauta dizia que as duas primeiras tentativas falharam pelo pagamento por fora; corrigido (só a segunda). A unidade e o modo seguem os mesmos.
+
+**Valem para as três**
+- **Fato central passou pela segunda busca:** sim. Sem cobrança até 2024 (NeoFeed 2020, Startups 2022, TechCrunch 2024) e início em 2025 cobrando do motorista (NeoFeed 2026, Le Ticket 2026, O Globo 2026). Seção 4.1.
+- **Mudança desde a pauta:** a pauta dizia que as duas primeiras tentativas falharam porque o passageiro combinava por fora. Corrigido: a primeira falhou por atrito (pagar antes de checar o motorista) e só a segunda por pagamento fora do app. A unidade (1 carona) e o modo (A) seguem os mesmos.
+
+**Tese A**
+- **Causa com fonte:** que o pagamento por fora derrubou a cobrança do passageiro e levou à cobrança do motorista é relato da própria empresa (Le Ticket e IKXO, `[atribuir]`). Que ela adiou a cobrança para crescer também é fala dela ("monetizar cedo frearia o crescimento", Le Ticket). O roteiro diz "segundo a empresa".
+- **Fora de um ano só:** sim, as promessas vão de 2015 a 2022. Mas a cobrança do motorista tem cerca de um ano e meio, e o resultado não é público: a resposta diz que ela "conseguiu cobrar", não que deu certo.
+- **Reavaliação:** é a tese da pauta ("quem paga a conta agora?"), com a correção acima. Não pede dado que falte na tabela.
+
+**Tese B**
+- **Causa com fonte:** cada fato tem fonte (liminar de dez/2024 com "cobra pelo serviço"; revogação em fev/2025; assinatura em 2025; defesa "sem fins lucrativos"). **A ligação entre eles é interpretação do canal:** nenhuma fonte diz que a assinatura enfraquece a defesa, e a liminar de 2024 é anterior à assinatura (a ação já citava "cobrança de taxas", sem dizer quais; os testes de cobrança devem ter começado por volta do início de 2024, se as "4 tentativas em 18 meses" terminaram com a assinatura em meados de 2025, conta minha). O roteiro tem de dizer que é leitura nossa, mostrar os dois lados e não prever o resultado.
+- **Fora de um ano só:** a disputa vem de 2019 (TJSP) a 2026 (TJPR). A assinatura é de 2025, e nenhum tribunal se pronunciou sobre ela.
+- **Reavaliação:** muda o gancho da pauta (de "quem paga" para "conflito com a própria defesa"). Precisaria, antes da arquitetura: número dos processos, leitura de ao menos uma decisão (TJPR ou TJRJ) e o texto dos termos de uso sobre o valor que o motorista pode cobrar (Lacunas 9).
+
+**Tese C**
+- **Causa com fonte:** Alemanha (pagamento obrigatório, contato bloqueado, saída de usuários para sites grátis) tem fonte qualitativa, sem número (Stiftung Warentest e Basic Thinking, 2016). Brasil, com relato da empresa `[atribuir]`. Que "ela vende acesso a passageiros" é a forma do canal de descrever a assinatura; a empresa fala em perfil confiável, avaliações e suporte (Le Ticket).
+- **Fora de um ano só:** compara 2016 (Alemanha) com 2024–2025 (Brasil) e 2025 (Índia, que segue sem cobrar). Não depende de um ano, mas depende de dois casos sem número de resultado.
+- **Reavaliação:** muda o recorte da pauta (de Brasil para comparação entre países). A regra de pautas pede ligação direta com o Brasil: a Alemanha entra só como contraste. Precisaria do número de usuários perdidos na Alemanha (Lacunas 7) ou de assumir que é relato qualitativo.
 
 ## 7. Lacunas e decisões para o autor
 

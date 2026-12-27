@@ -7,7 +7,7 @@ Cópia, no repositório, das notas que o Claude guarda localmente sobre como o a
 - [Roteiro inteiro antes de narrar](roteiro-inteiro-antes-de-narrar.md): rubrica em subagente e aprovação do roteiro completo antes de qualquer áudio.
 - [Fluxo curto](fluxo-curto.md): três conversas de trabalho e dois testes em chat comum; o autor achou o processo anterior longo demais.
 - [Ep. 002: revamp da arquitetura](ep002-revamp-arquitetura.md): reprovado em 26/12/2026 e em espera; há uma proposta nova não aprovada.
-- [Ep. 003: BlaBlaCar](ep003-blablacar.md): **próximo vídeo**, para janeiro de 2027; começar pela pesquisa.
+- [Ep. 003: BlaBlaCar](ep003-blablacar.md): **próximo vídeo**, para janeiro de 2027; pesquisa pronta, falta o portão da tese (`teste-tese.md`).
 - [Pautas como o autor quer](pautas-como-o-autor-quer.md): padrão de pauta, fontes, idiomas e ritmo de trabalho.
 
 - [Memória espelhada no repo](memoria-espelhada-no-repo.md): esta pasta é cópia da memória local; manter as duas em sincronia.
