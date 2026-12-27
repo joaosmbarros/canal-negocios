@@ -1,0 +1,77 @@
+{
+  "geradoEm": "2026-12-27",
+  "entradas": {
+    "assinaturaMensal": 19.9,
+    "assinaturaPlanoAnual": 14.9,
+    "taxaPorViagem": 0.15,
+    "taxaPrometidaPassageiro": 0.15,
+    "viagensAnoMotoristaFrequenteBR": 90,
+    "viagensAnoMotoristaFrequenteFR": 30,
+    "trechos": {
+      "Rio–Macaé": {
+        "carona": 62,
+        "onibus": 72
+      },
+      "Rio–Cabo Frio": {
+        "carona": 55,
+        "onibus": 81
+      },
+      "Rio–Angra": {
+        "carona": 49,
+        "onibus": 87
+      }
+    }
+  },
+  "simulacoes": [
+    "Motorista frequente com 90 viagens/ano = 7,5 viagens por mês, todas Rio–Cabo Frio com 3 passageiros (R$ 165 por viagem). O \"90\" é da empresa e pode contar viagens publicadas, não lotadas.",
+    "A taxa de 15% incide sobre o valor que o motorista recebe dos passageiros (a fonte não diz a base).",
+    "Taxa de 15% do passageiro aplicada por cima do preço da carona, como na promessa de 2022. Nunca foi cobrada em escala; é ilustração."
+  ],
+  "motorista": {
+    "empateAssinaturaMensal": 132.67,
+    "empateAssinaturaPlanoAnual": 99.33,
+    "viagemRioCaboFrio3Passageiros": {
+      "recebido": 165,
+      "taxa15": 24.75
+    },
+    "frequenteSimulado": {
+      "viagensPorMes": 7.5,
+      "recebidoMes": 1237.5,
+      "sePagasse15": 185.63,
+      "assinatura": 19.9,
+      "assinaturaPorViagem": 2.65,
+      "assinaturaComoPctDoRecebido": 1.61
+    },
+    "eventual1ViagemMes": {
+      "recebido": 124,
+      "sePagasse15": 18.6,
+      "assinatura": 19.9
+    }
+  },
+  "passageiroSePagasse15": {
+    "Rio–Macaé": {
+      "carona": 62,
+      "onibus": 72,
+      "diferencaParaOOnibus": 10,
+      "taxa15": 9.3,
+      "caronaComTaxa": 71.3,
+      "fatiaDaDiferencaQueATaxaCome": 93
+    },
+    "Rio–Cabo Frio": {
+      "carona": 55,
+      "onibus": 81,
+      "diferencaParaOOnibus": 26,
+      "taxa15": 8.25,
+      "caronaComTaxa": 63.25,
+      "fatiaDaDiferencaQueATaxaCome": 31.73
+    },
+    "Rio–Angra": {
+      "carona": 49,
+      "onibus": 87,
+      "diferencaParaOOnibus": 38,
+      "taxa15": 7.35,
+      "caronaComTaxa": 56.35,
+      "fatiaDaDiferencaQueATaxaCome": 19.34
+    }
+  }
+}

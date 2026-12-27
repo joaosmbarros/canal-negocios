@@ -159,9 +159,9 @@ Formato de `.claude/evals/portao-tese.md` (até 90 palavras por tese). O portão
 
 ## 7. Lacunas e decisões para o autor
 
-1. **Pergunta para o autor (regra 5):** você já usou o BlaBlaCar como motorista ou passageiro? Sem isso, nada em primeira pessoa.
+1. **Experiência do autor (regra 5), resolvido em 27/12/2026:** o autor já usou o BlaBlaCar como passageiro e nunca foi cobrado pelo app. Pode entrar em primeira pessoa só como passageiro ("eu já usei como passageiro e nunca paguei nada ao aplicativo"). Nada em primeira pessoa como motorista. Última viagem: São Paulo–Campinas, maio de 2026, já na fase de cobrança. Os motoristas contaram que agora pagam uma taxa mensal para oferecer caronas, sem muito atrito. Usar como relato do autor, sem generalizar.
 2. **Promessa de 2015 (10% a 15% "em cerca de dois anos")** só apareceu no resumo da busca; TecMundo e Tecnoblog bloquearam a leitura. Tentar o Wayback Machine ou outro veículo antes de levar à tela. Se não fechar, contar só as promessas de 2020 e 2022, que estão lidas.
-3. **A cobrança vale para todos os motoristas?** O Globo (jun/2026) diz "alguns grupos de usuários" e que, na maior parte do país, o valor vai inteiro ao condutor. Conferir no app ou na central de ajuda da empresa quem paga hoje. Proposta: o autor olhar o app, o que também resolve o item 1.
+3. **A cobrança vale para todos os motoristas?** O Globo (jun/2026) diz "alguns grupos de usuários" e que, na maior parte do país, o valor vai inteiro ao condutor. A experiência do autor confirma o lado do passageiro (nunca cobrado), o que bate com o NeoFeed (plano do passageiro só em teste). Do lado do motorista, conferir na central de ajuda da empresa se todos pagam ou só parte.
 4. **Resultado da cobrança:** quantos motoristas assinam, se houve saída de motoristas, receita do Brasil. Nada público. Tratar como desconhecido, sem simular.
 5. **Receita das passagens de ônibus:** não há valor nem comissão por bilhete. A meta de 2020 (R$ 84 milhões em vendas no 1º ano, Canaltech) é meta, não resultado.
 6. **"€ 6,5 de ganho médio"**: não sei se é por assento ou por viagem. Não usar sem esclarecer.
