@@ -20,6 +20,7 @@ Responda em português do Brasil.
 pauta → pesquisa → viabilidade → roteiro-longo → video-longo
 Cada episódio fica em `episodios/<id>/`. Um capítulo por conversa quando a conversa pesar.
 Paradas com o autor: tema, números e conclusão, roteiro e custo da narração, vídeo final.
+Antes de pauta, roteiro ou narração, leia as notas de trabalho com o autor em `.claude/memoria/` (comece pelo README).
 
 ## Identidade visual
 Editorial e sóbria, sem ícones, degradês ou enfeites. Logo só com o nome, "Negócios / Reais" empilhado (avatar: nome ou "NR").

@@ -1,0 +1,12 @@
+# Memória de trabalho com o autor
+
+Cópia, no repositório, das notas que o Claude guarda localmente sobre como o autor quer o trabalho. Fica aqui para que sessões sem acesso ao computador (Claude na web) também leiam. Leia antes de pauta, roteiro ou narração.
+
+- [Estilo dos roteiros](estilo-dos-roteiros.md): linguagem fácil e direta, sem cacoetes de IA, cadência variada.
+- [Créditos só com ordem explícita](creditos-so-com-ordem-explicita.md): gerar narração só com "pode gerar" e texto fechado; sem regerar sozinho.
+- [Roteiro inteiro antes de narrar](roteiro-inteiro-antes-de-narrar.md): rubrica em subagente e aprovação do roteiro completo antes de qualquer áudio.
+- [Ep. 002: revamp da arquitetura](ep002-revamp-arquitetura.md): o autor reprovou o episódio em 26/12/2026; refazer a arquitetura (opção A ou B).
+
+- [Memória espelhada no repo](memoria-espelhada-no-repo.md): esta pasta é cópia da memória local; manter as duas em sincronia.
+
+Quando uma nota mudar, atualize as duas cópias: esta e a memória local do Claude.
