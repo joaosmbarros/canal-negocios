@@ -17,9 +17,9 @@ Responda em português do Brasil.
 8. Nenhum episódio pode ser o mesmo roteiro com outros números: cada um traz um achado próprio.
 
 ## Fluxo
-pauta → pesquisa → viabilidade → roteiro-longo → video-longo
+pauta → pesquisa → portão da tese → viabilidade → roteiro-longo → leitor leigo e rubrica → video-longo
 Cada episódio fica em `episodios/<id>/`. Um capítulo por conversa quando a conversa pesar.
-Paradas com o autor: tema, números e conclusão, arquitetura, roteiro inteiro com o laudo da rubrica, custo da narração, vídeo final.
+Paradas com o autor: tema, tese (escolhida entre três), números e conclusão, arquitetura, roteiro inteiro com os laudos, custo da narração, vídeo final.
 Antes de pauta, roteiro ou narração, leia as notas de trabalho com o autor em `.claude/memoria/` (comece pelo README).
 
 ## Identidade visual

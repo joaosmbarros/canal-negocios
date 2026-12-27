@@ -1,0 +1,17 @@
+# Cap. 3 - Margem de quê
+# TELA (abertura do capítulo): barra de R$ 100 com uma fatia de R$ 20 destacada e a legenda "margem = 20%". Rótulo: "exemplo ilustrativo, não é dado de empresa".
+# TELA: duas barras da Smart Fit: "52% margem da unidade madura (antes de sede, vendas e G&A)" e "31,7% EBITDA ajustado do grupo (depois do aluguel)". Rótulo: "métricas publicadas pela empresa".
+# Fonte: release 4T25 (11/03/2026): margem bruta caixa das maduras, 52%; EBITDA ajustado de 2025, R$ 2.292,0 mi, 31,7%, pré-IFRS 16.
+Margem é quanto sobra de cada real que entra. Se uma academia recebe 100 reais dos alunos e, depois de pagar as contas, sobram 20, a margem é de 20 por cento. Só que existe mais de um tipo de margem, porque muda quais contas entram nessa subtração. Algumas contam só os custos da academia. Outras também descontam as despesas da matriz. E algumas descontam o aluguel, outras não. Por isso, quando uma rede fala em margem, vale perguntar qual margem é essa.
+
+A Ismárt Fiti divulga 52 por cento nas academias maduras. Essa é a margem da unidade, antes das despesas de vendas e de administração da matriz. A margem da empresa toda, o EBITDA ajustado, foi de 31,7 por cento em 2025, já depois do aluguel.
+
+# TELA: tabela "2025, conta própria, mesma conta nas duas DFs auditadas": linha "EBITDA contábil (antes do aluguel)": Smart Fit 47,7% | Selfit 47,6%; linha "depois do aluguel pago": Smart Fit 30,9% | Selfit 32,0%.
+# Fonte: matriz.md, seção 3.3. Smart Fit: EBITDA contábil R$ 3.455,0 mi; arrendamento pago R$ 1.216,8 mi; proxy R$ 2.238,2 mi; receita líquida R$ 7.241,7 mi. Selfit: R$ 183,7 mi; R$ 60,1 mi; R$ 123,6 mi; R$ 386,1 mi. D&A da DFC nas duas.
+A Selfit não publica EBITDA. Então peguei as demonstrações auditadas das duas e fiz a mesma conta: resultado operacional mais depreciação e amortização. Pela regra contábil atual, o aluguel das academias vira dívida e depreciação, e por isso esse número sai antes de pagar aluguel: 47,7 por cento na Ismárt Fiti e 47,6 na Selfit. Se eu tiro o aluguel que cada uma pagou em caixa, a margem cai pra 30,9 na Ismárt Fiti e 32 na Selfit.
+
+# TELA: "Contas do autor, não são métricas das empresas. EBITDA ajustado da Smart Fit (31,7%) tem ajustes dela e não é a mesma medida."
+# Fonte: matriz.md, 3.3: proxy da Smart Fit R$ 2.238,2 mi contra EBITDA ajustado do release de R$ 2.292,0 mi (diferença de R$ 53,8 mi, ajustes não reconstituídos). Escala: R$ 7.241,7 mi contra R$ 386,1 mi de receita líquida (cerca de 19 vezes).
+Duas ressalvas. A primeira é que essas contas são minhas: nenhuma das duas empresas publica esses números. A segunda é que o EBITDA ajustado que a Ismárt Fiti divulga, de 31,7, tem ajustes da própria empresa. Chega perto do meu 30,9, mas não é a mesma medida, e a Selfit não publica nada equivalente. Também não dá pra esquecer o tamanho: a Ismárt Fiti tem uma receita umas 19 vezes maior e opera em vários países.
+
+Feitas as ressalvas, a conta igual nas duas mostra uma coisa. A margem, sozinha, não separa as duas redes. O que separa vem depois.

@@ -8,7 +8,7 @@ Grave o dossiê em `episodios/<id>/pesquisa.md`. O objetivo é achar **uma hist�
 - **Contexto brasileiro por padrão:** não importe premissas americanas (ex.: moedas em lavanderia, FDD público como se fosse igual ao Brasil) nem traduza médias dos EUA como se valessem aqui.
 - **Fontes aceitas:** qualquer uma identificável, com link e data (notícia, entrevista, podcast, vídeo, relato de fundador ou franqueado, estimativa de mercado, site da empresa). Balanço, RI/CVM e documento oficial são opcionais: use quando ajudarem a história ou forem o jeito mais rápido de conferir.
 - **Fonte fraca ou interessada:** marque `[atribuir]` e anote de quem é a informação (fundador, empresa, franqueadora, fornecedor, matéria patrocinada). O roteiro diz isso na fala.
-- **Fato central:** é o número ou acontecimento que derruba a tese se estiver errado. Faça uma segunda busca. Se as fontes divergirem, registre as duas versões e indique a mais cautelosa.
+- **Fato central:** é o número ou acontecimento que derruba a tese se estiver errado. Faça uma segunda busca e registre "conferido em: fonte, data". Balanço auditado e documento oficial dispensam essa etapa. Se as fontes divergirem, registre as duas versões e indique a mais cautelosa.
 - **Fórum e rede social:** servem para achar pauta, dúvida e dor do público, não para provar número.
 - **COF no Brasil:** não presuma que a Circular de Oferta de Franquia estará pública. Se não encontrar documento oficial verificável, use balanços/RI, reportagens com franqueados nomeados, dados da ABF ou processos públicos, e registre a ausência em Lacunas.
 - **Zero invenção:** nunca invente caso, contrato ou número. Não achou, vai para Lacunas.
@@ -38,5 +38,8 @@ Contas derivadas: só divida dois totais (ex.: alunos ÷ unidades) se ambos tive
 ### 5. Steelman (o melhor argumento a favor)
 Resuma, com evidência real, o argumento mais forte de quem defende ou opera bem aquele modelo — para evitar roteiro raso ou enviesado.
 
-### 6. Lacunas e decisões para o autor
+### 6. Três teses para o portão
+Proponha 3 teses diferentes, no formato de `.claude/evals/portao-tese.md`. Pelo menos uma parte da história, e não dos números.
+
+### 7. Lacunas e decisões para o autor
 Liste tudo que não foi encontrado com fonte confiável (incluindo custo de saída, deságio de revenda ou ocupação real), propondo se deve ser buscado em outra base ou tratado explicitamente como simulação no cálculo.

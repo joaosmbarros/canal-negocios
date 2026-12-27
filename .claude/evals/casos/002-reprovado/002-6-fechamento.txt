@@ -1,0 +1,21 @@
+# Cap. 6 - Fechamento (reescrito em 24/12/2026: Selfit x Smart Fit em 2026, "será que a Selfit aguenta essa briga?")
+# TELA: duas colunas, "Selfit | Smart Fit", rótulo "2026". Linhas: "Academias abertas até meados do ano: cerca de 40 (julho) | 197 (até outubro)"; "Meta de aberturas no ano: de 250 a 300 unidades no total | mais de 330 novas"; "Investimento: cerca de R$ 3,5 mi por academia | R$ 1,8 bi em nove meses"; "Dívida nova no ano: R$ 142,5 mi (fevereiro) | 15ª emissão, até R$ 1,25 bi, para refinanciar".
+# Fonte: Selfit: Mercado & Consumo 20/01/2026 (33 academias até março, R$ 115,5 mi, 29 próprias e 4 franquias, cerca de R$ 3,5 mi cada, anúncio da rede); 5ª debênture, emissão de 27/02/2026, CDI + 2,05% (registro em Mais Retorno, matriz.md); Folha de Pernambuco 14/07/2026 (210 unidades, "cerca de 40" aberturas no ano e "pelo menos mais 90" até dezembro, falas do fundador); Seu Dinheiro 03/08/2026 (205 unidades, meta de 250, retorno em cerca de 3 anos = afirmação da empresa); Exame 16/05/2026 (183 unidades). As contagens de unidades variam de fonte para fonte e a data de cada uma está acima. Smart Fit: release do 3T26, 04/11/2026 (capex de 9 meses R$ 1.822,5 mi, sendo R$ 1.461,5 mi de expansão; 197 adições no ano até outubro, incluindo 30 da Evolve, comprada em agosto; guidance de 330 a 350 aberturas, cerca de 80% próprias; caixa R$ 3.296 mi em 30/09/2026); Forbes 27/07/2026 (15ª emissão de debêntures, até R$ 1,25 bi, para refinanciar dívida; é a leitura da reportagem). Base de 2.084 academias no fim de 2025: matriz.md 3.3.
+# Estimativa (conta própria, não é dado publicado): de 183 para 250 são 67 academias; a cerca de R$ 3,5 mi cada, e com a maior parte própria, a obra fica em torno de R$ 200 mi. Caixa de dezembro de 2025 (R$ 77,6 mi) mais a debênture de fevereiro (R$ 142,5 mi) dá R$ 220 mi. Crescimento: 250 sobre 183 = 37%; 330 a 350 sobre 2.084 = de 16% a 17% (aberturas, não adições líquidas).
+# Faltou achar: captação da Selfit em 2026 além da debênture (fundo, IPO, aporte): nada nas fontes lidas. Matéria de 08/09/2026 (32 aberturas de agosto a dezembro, R$ 91 mi) não foi lida na íntegra (acesso negado), por isso fica fora da fala.
+Passando pra 2026, a pergunta é outra. Não é quem tem a melhor margem. É quem aguenta o próprio ritmo.
+
+A Selfit começou 2026 anunciando 33 academias novas até março. Em fevereiro, pegou mais 142 milhões emprestados, em debêntures. Terminou 2025 com 183 unidades, e a meta que a rede citava pra dezembro de 2026 ficava entre 250 e 300.
+
+A Ismart Fit também pisou fundo. Até setembro de 2026, investiu quase 2 bilhões de reais, e a maior parte foi em academia nova. Falou que ia abrir mais de 330 em 2026, e ainda tinha mais de 3 bilhões em caixa.
+
+Em tamanho, a Ismart Fit gastava muito mais. Em proporção, quem corria mais era a Selfit: queria crescer mais de um terço em um ano, e a Ismart Fit, uns 16 por cento.
+
+E tem um detalhe. Pela nossa conta, a obra das novas ficava perto de 200 milhões, quase tudo o que a Selfit tinha em caixa mais o empréstimo de fevereiro. E a própria rede diz que uma academia nova leva uns 3 anos pra devolver o que custou. As de 2026 só pagam a conta por volta de 2029. Até lá, os juros correm.
+
+# TELA: dois blocos de duas colunas, "Smart Fit | Selfit", ambos rotulados "2025, % da receita líquida". Bloco 1: "EBITDA contábil (conta própria): 47,7% | 47,6%". Bloco 2: "Lucro líquido: 8,8% | 1,9%".
+# Fonte: matriz.md, 3.3. Receita líquida como base nas duas redes.
+# Conclusão do autor (regra 7). Este texto é proposta e aguarda a aprovação do autor.
+Então, a Selfit aguenta essa briga? Se as academias novas encherem rápido, os juros cabem. Se encherem devagar, a margem que hoje sobra some. A Ismart Fit pode errar em algumas academias e seguir em frente. A Selfit tem bem menos espaço pra errar. Margem parecida não é conta parecida.
+
+# TELA (aviso padrão, rodapé): "Valores variam por cidade e por unidade. Estimativas e contas próprias estão marcadas; este vídeo não é recomendação personalizada nem promessa de lucro. A narração é voz de IA."

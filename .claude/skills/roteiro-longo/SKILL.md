@@ -4,6 +4,9 @@ description: Planeja a arquitetura e escreve o roteiro de um vídeo longo (8 a 1
 ---
 Leia `.claude/linha-editorial.md`, `references/referencia-roteiro.md` e `references/diretrizes-estilo.md` antes de planejar ou escrever qualquer capítulo. Use como únicas fontes de fatos e números o `episodios/<id>/pesquisa.md` e a conta do episódio (`matriz.md` no Modo A, `resultado.json` no Modo B). Abaixo, "a conta" é esse arquivo.
 
+## Antes do Passo 1
+A tese precisa ter passado no portão `.claude/evals/portao-tese.md` e sido escolhida pelo autor. Sem isso, rode o portão primeiro.
+
 ## Fluxo obrigatório em 2 passos (não pule o Passo 1)
 
 ### Passo 1 — Arquitetura (`roteiros/<id>-arquitetura.md`)
@@ -11,7 +14,7 @@ Antes de escrever uma linha de narração, entregue ao autor apenas a planta do 
 1. **Tese anti-óbvia (1 frase):** qual crença popular o vídeo desmonta e qual mecanismo econômico explica a realidade.
 2. **Ponte do gancho (1 frase):** explique como a cena inicial leva causalmente à pergunta do vídeo. Se for possível apagar a primeira frase sem quebrar o sentido da segunda, troque a cena.
 3. **Alvo de duração e volume:** padrão de **8 a 12 min** (1.200 a 1.700 palavras faladas, ~7.500 a 10.500 caracteres sem linhas `#`). Só faça formato menor se o autor pedir explicitamente.
-4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado da conta ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, e a meta de palavras.
+4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado da conta ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, a meta de palavras e quantos valores serão falados (teto de 6 por capítulo e 25 no vídeo).
 5. **Cadeia de objeções (mínimo 3):** perguntas que um cético faria de verdade ("mas e se...?"), incluindo o melhor argumento a favor do modelo (*steelman*).
 6. **Blocos opcionais omitidos:** se deixar de fora caso histórico, metáfora ou vilão sistêmico, diga o motivo em 1 linha.
 
@@ -29,6 +32,7 @@ Só rode após aprovação do Passo 1. Grave um arquivo por capítulo. Linhas co
 ## Regras de voz natural e síntese de áudio (vídeo inteiro)
 - **Escreva para o ouvido, não para o olho:** a regra de fluidez vale do primeiro ao último capítulo, não só na abertura.
 - **Corte o *staccato*:** evite frases isoladas de 1 a 3 palavras para forçar drama ("Errado.", "Você.", "Verdade.", "Quase nada."). No máximo 2 ou 3 no vídeo inteiro. Ligue ideias da mesma respiração com conjunções e orações subordinadas naturais ("mas", "porque", "então", "o que", "enquanto"), sem usar travessão, dois-pontos ou "só que" como muleta recorrente.
+- **Orçamento de números:** até 6 valores falados por capítulo e 25 no vídeo. O que passar disso vai para a tela ou sai. Anos não contam.
 - **Números legíveis em áudio:** evite empilhar 3 ou mais números novos em uma frase curta, mas prefira períodos integrados com orações subordinadas a picar o texto em fragmentos. Sempre que ajudar, ancore o valor em uma referência concreta.
 - **Português falado sóbrio e simples:** sem rigidez burocrática e sem forçar informalidade ("pra", "pro", "né?" em excesso). Substitua jargão financeiro ou corporativo ("receita mensal recorrente", "churn", "capex", "G&A") pelo efeito prático em linguagem comum (ex.: "garantir a receita por mais tempo"). Evite imperativos de apostila ("Digamos que", "Repare que", "Some as duas coisas", "Alguém pode dizer que"), dois-pontos catafórico ("conhece o roteiro:", "a resposta é simples:"), pivôs adversativos de impacto ("só que a conta que importa é outra", "mas a verdade é..."), regra de três ou anáfora decorativa ("sem X, sem Y e sem Z"), anúncio de roteiro ("vou fazer essa conta", "separando dado de estimativa") e clichês de IA.
 - **Varie as entradas das objeções:** proibido repetir molde fixo de FAQ (pergunta seca -> resposta seca -> ressalva).
@@ -40,6 +44,6 @@ Releia apenas o texto falado (ignorando linhas `#`) e confira:
 2. Nenhum número diverge da conta ou do `pesquisa.md`.
 3. Todas as lacunas/estimativas estão marcadas como hipótese ou simulação.
 4. A abertura passa no teste de exclusão (apagar a primeira frase quebra a ligação com a segunda) e o texto cumpre `references/diretrizes-estilo.md` (sem jargão evitável, anúncio de roteiro, dois-pontos catafórico ou pivô adversativo de impacto).
-5. Informe ao autor a **contagem de palavras e de caracteres por capítulo e total** (só texto narrado).
-6. Rode a rubrica (`.claude/evals/prompt.md`) no roteiro inteiro, em subagente separado, e entregue o laudo junto com o texto. Nada é narrado antes de o autor aprovar o roteiro inteiro.
+5. Rode `node scripts/contar-roteiro.mjs roteiros/<id>-*.txt` e informe ao autor palavras, caracteres e valores por capítulo e no total. Se o orçamento de números falhar, corte antes de entregar.
+6. Rode o leitor leigo (`.claude/evals/leitor-leigo.md`) e depois a rubrica (`.claude/evals/prompt.md`) no roteiro inteiro, cada um em um subagente separado, e entregue o laudo junto com o texto. Nada é narrado antes de o autor aprovar o roteiro inteiro.
 7. Com o roteiro aprovado, sugira gerar **primeiro apenas a abertura** (`npm run narrar -- <id>-1-abertura`) para ouvir o ritmo.

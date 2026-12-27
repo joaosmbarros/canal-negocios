@@ -1,0 +1,14 @@
+# Cap. 2 - Quem carrega o quê
+# TELA: quatro colunas curtas, uma por rede: "Smart Fit | capital aberto, cerca de 80% próprias", "Selfit | fechada, 79,8% próprias, dívida", "Gaviões | franquia, o franqueado põe o dinheiro", "Engenharia do Corpo | (volta no fim)".
+# Fonte: release 4T25 (11/03/2026): 2.048 unidades da marca, 80,7% próprias, capex de R$ 6,3 mi por academia nova (275 próprias inauguradas), sem ponto comercial. DFP 2025: aluguel fixo 15,9% + variável e ocupação 2,8% = 18,7% da receita líquida (conta própria); royalties de franquias R$ 145,6 mi = 2,0%. Sem controlador definido desde 23/02/2026.
+Começo pela Ismárt Fiti, que carrega mais coisa por conta própria. Das 2.048 academias da marca, cerca de 80 por cento são da empresa, e não de franqueados. Cada academia nova custou, em média, 6,3 milhões de reais em 2025, sem contar o ponto comercial. O aluguel pesa uns 18 por cento da receita, uma estimativa minha que fica perto do que as demonstrações auditadas mostram. As franquias existem, mas os royalties dão só 2 por cento da receita. É uma empresa de capital aberto e, desde fevereiro de 2026, sem controlador definido.
+
+# TELA: "Selfit, 31/12/2025: 183 unidades | 146 próprias (79,8%) | dívida bruta R$ 355,3 mi, atrelada ao CDI".
+# Fonte: DF 2025 da Selfit (PwC, 27/03/2026), Notas 1, 12 e 22; capital social: aumento de R$ 39 mil no ano. H.I.G. desde 2015: Seu Dinheiro (03/08/2026) e NeoFeed (16/10/2025), sem dizer quem controla hoje.
+A Selfit tem um desenho parecido. Das 183 unidades do fim de 2025, 146 são próprias, também perto de 80 por cento. A diferença está em como a obra foi paga. O capital social praticamente não mudou em 2025, e a expansão foi financiada por dívida: 355 milhões de reais, toda atrelada ao CDI. Um fundo de private equity, o H.I.G., aparece como investidor desde 2015, segundo a imprensa. Quem controla hoje, as matérias que eu li não dizem.
+
+# TELA: "Gaviões: segundo o InfoMoney, controle da família Aguiar; R$ 113 mi de receita em 2023 (dado da empresa)". Rótulo: "Investimento de R$ 2,8 a 7 mi por unidade e retorno em 30 meses: afirmação comercial da rede, não verificada".
+# Fonte: InfoMoney, 04/09/2024; release no Portal do Franchising, 16/03/2026 (COM). Contagem de unidades da Gaviões não resolvida ("100" e "mais de 80" na mesma página): não usar.
+A Gaviões cresce por franquia, e nesse modelo quem põe o dinheiro é o franqueado. Segundo o InfoMoney, a rede é controlada pela família Aguiar e faturou 113 milhões de reais em 2023, número dado pela própria empresa. Num comunicado, a rede anuncia investimento de 2,8 a 7 milhões por unidade, e eles dizem que dá pra recuperar em 30 meses.
+
+São jeitos diferentes de dividir o mesmo risco, e cada um tem um preço. A gente pode investigar mais de perto olhando pra margem das duas maiores.
