@@ -23,6 +23,24 @@ Use este arquivo para calibrar **mecanismo narrativo e cadência em português f
 - O *Modern MBA* resume um balanço inteiro em imagens imediatas ("carro parado = assento de avião vazio", dívida colateralizada = "chamada de margem") e fecha com uma ironia que resume o vídeo ("quando você não possui nada, não controla nada").
 - O *PolyMatter* fecha deixando uma pergunta estratégica em aberto.
 
+### Três formatos escolhidos pelo autor (27/12/2026)
+- **Dilema de uma empresa** (*InvestNews, "De queridinha do mercado a alvo de intervenção"*): abre com passageiros andando nos trilhos, diz quem é a responsável e opõe dois lados, o investidor satisfeito e o passageiro mal atendido. Conta em ordem o que a empresa queria, o que deu errado e o que ela conseguiu em outra frente. O melhor argumento a favor dela aparece no meio, e a crise maior fica para o fim (80% a 85% do texto). Fecha no problema que falta resolver.
+- **Queda com motivos** (*Company Man, "Wendy's - The Rise and Fall?"*): abre em uma marca que todos conhecem e no que a tornou famosa. O fato novo chega cedo (9%), seguido dos sinais da queda e de uma ressalva para não exagerar. Depois vêm cinco motivos, cada um com um caso próprio. Um deles é uma tentativa que falha repetidas vezes ao longo de 40 anos.
+- **Gente que vive disso** (*Marcelo Baccarini, "O restaurante que cozinha pras câmeras"*): apresenta várias pessoas em frases curtas, cada uma com uma curiosidade e um resultado em dinheiro, e só então faz a pergunta. Cada pessoa mostra o que faz, quanto ganha e o que isso custa a ela. Depende de entrevista. No nosso canal, serve com histórias já publicadas, citadas na fala.
+
+**Medidas com `contar-roteiro.mjs` (transcrições enviadas pelo autor, que não ficam no repositório):**
+
+| | Valores por 1.500 palavras | Maior concentração em 250 palavras | Frase mediana |
+|---|---|---|---|
+| Company Man | 15 | 5 | 20 palavras |
+| InvestNews | 23 | 9 | 18 palavras |
+| Marcelo Baccarini (entrevistas) | 36 | 17 | 7 palavras |
+| 002 reprovado | 66 | 17 | 13 palavras |
+
+**O que há em comum:** um nome conhecido ou uma pessoa nos primeiros segundos; um motivo para se importar antes de qualquer conta; números que dão tamanho a um acontecimento, sem ensinar a calcular; a crise ou o custo mostrados por fatos com data. Nenhum explica termo contábil.
+
+**O que não copiar:** pedir inscrição ou comentário no meio, usar informação falsa como isca para corrigir depois (um entrevistado do Baccarini defende isso) e somar assuntos soltos em torno do tema.
+
 ---
 
 ## 2. Anti-exemplo real do canal (NÃO fazer)

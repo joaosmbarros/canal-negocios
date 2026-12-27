@@ -77,5 +77,5 @@ O resultado deve apresentar densidade informacional, continuidade sintática, na
 - A proibição de criar suspense ou expectativa vale para a frase. Na estrutura, o vídeo deve manter uma pergunta em aberto e respondê-la aos poucos, desde que não esconda informação que o espectador precisa para entender o trecho.
 - Perguntas reais de um cético (objeções que movem o episódio) continuam permitidas; proíbem-se apenas perguntas retóricas decorativas seguidas de auto-resposta imediata ("Você sabe por quê? Porque...").
 - Mantenha português falado sóbrio e fluido: sem rigidez burocrática e sem forçar informalidade artificial ("né?", "pra", "pro" em excesso).
-- Não anuncie o que o vídeo vai fazer ("vou mostrar", "vou fazer essa conta separando dado de estimativa"). Apresente o dado e marque a estimativa apenas no ponto em que ela entra.
+- Não anuncie o que o vídeo vai fazer ("vou mostrar", "vou fazer essa conta separando dado de estimativa"). A exceção são até duas frases com a pergunta do vídeo, logo depois do gancho. Apresente o dado e marque a estimativa apenas no ponto em que ela entra.
 - Descreva o efeito prático em português comum em vez de usar jargão financeiro ou corporativo (ex.: "garantir a receita por mais tempo" em vez de "receita mensal recorrente"; traduza ou substitua termos como "churn", "capex" e "G&A").

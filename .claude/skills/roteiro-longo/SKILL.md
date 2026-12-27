@@ -11,28 +11,28 @@ A tese precisa ter passado no portão `.claude/evals/portao-tese.md` e sido esco
 
 ### Passo 1 — Arquitetura (`roteiros/<id>-arquitetura.md`)
 Antes de escrever uma linha de narração, entregue ao autor apenas a planta do vídeo e **espere aprovação**:
-1. **Tese anti-óbvia (1 frase):** qual crença popular o vídeo desmonta e qual mecanismo econômico explica a realidade.
+1. **Tese com tensão (1 frase):** qual crença popular os fatos derrubam, ou quais dois interesses não cabem juntos, e qual mecanismo explica isso.
 2. **Ponte do gancho (1 frase):** explique como a cena inicial leva causalmente à pergunta do vídeo. Se for possível apagar a primeira frase sem quebrar o sentido da segunda, troque a cena.
 3. **Alvo de duração e volume:** padrão de **8 a 12 min** (1.200 a 1.700 palavras faladas, ~7.500 a 10.500 caracteres sem linhas `#`). Só faça formato menor se o autor pedir explicitamente.
-4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado da conta ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, a meta de palavras e quantos valores serão falados (teto de 6 por capítulo e 25 no vídeo).
-5. **Cadeia de objeções (mínimo 3):** perguntas que um cético faria de verdade ("mas e se...?"), incluindo o melhor argumento a favor do modelo (*steelman*).
+4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado da conta ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, a meta de palavras e quantos valores serão falados (teto de 9 em um capítulo e 25 no vídeo). Diga também qual dos formatos de `referencia-roteiro.md` o vídeo segue.
+5. **Contraditório (mínimo 2):** perguntas que um cético faria de verdade ("mas e se...?"), incluindo o melhor argumento a favor do modelo (*steelman*).
 6. **Blocos opcionais omitidos:** se deixar de fora caso histórico, metáfora ou vilão sistêmico, diga o motivo em 1 linha.
 
 ### Passo 2 — Roteiro final (`roteiros/<id>-<n>-<capitulo>.txt`)
 Só rode após aprovação do Passo 1. Grave um arquivo por capítulo. Linhas começando com `#` não são narradas (`# TELA:`, `# Fonte:`, `# matriz.md:`, `# resultado.json:`).
 
 ## Regras de estrutura e conteúdo
-- **Zero saudação ou apresentação de canal:** os primeiros 15–20 s abrem em uma cena concreta com alguém dentro ou em uma situação que o espectador reconhece como sua, em frase corrida. Número entra depois, para servir à pergunta; contraste numérico não abre vídeo.
+- **Zero saudação ou apresentação de canal:** os primeiros 15–20 s abrem em uma cena concreta com alguém dentro, em uma situação que o espectador reconhece como sua ou em uma marca que ele conhece e que mudou de situação, em frase corrida. Número entra depois, para servir à pergunta; contraste numérico não abre vídeo.
 - **Unidade de análise visível:** ancore o raciocínio em uma unidade concreta (1 pedido, 1 ciclo, 1 loja, 1 contrato) antes de escalar para médias, setor ou total das empresas. No Modo A, a comparação entre empresas vem depois de uma unidade que explique o mecanismo.
 - **Fidelidade e transparência:** caso real só com fonte (link e data) presente no `pesquisa.md`. O que estiver marcado `[atribuir]` diz na fala de quem é a informação ("segundo o fundador", "a empresa diz"). Sem dado real, trate explicitamente como simulação na fala e em `# TELA:`. Nunca invente caso, contrato ou número.
 - **Patrocínio / pausa de planilha:** nunca segure a planilha por 30–60 s no meio do roteiro. Se houver patrocinador, posicione imediatamente *antes* da resposta mais surpreendente. A planilha entra apenas como menção rápida (até 5 s) no capítulo final, com o link na descrição e sem tom imperativo.
 - **Aviso legal fora da locução:** frases como "não é recomendação personalizada" vão **apenas** em `# TELA:`. Na fala, no máximo uma ressalva natural e breve ("esses números mudam de cidade pra cidade").
-- **Fechamento em fato apurado:** termine com um fato do episódio que inverta a premissa inicial ou abra o problema concreto do próximo. Não especule sobre o futuro das empresas nem use tom de conclusão escolar.
+- **Fechamento em fato apurado:** termine com um fato do episódio que inverta a premissa inicial, mostre o problema que ainda falta resolver ou abra o do próximo vídeo. Não especule sobre o futuro das empresas nem use tom de conclusão escolar.
 
 ## Regras de voz natural e síntese de áudio (vídeo inteiro)
 - **Escreva para o ouvido, não para o olho:** a regra de fluidez vale do primeiro ao último capítulo, não só na abertura.
 - **Corte o *staccato*:** evite frases isoladas de 1 a 3 palavras para forçar drama ("Errado.", "Você.", "Verdade.", "Quase nada."). No máximo 2 ou 3 no vídeo inteiro. Ligue ideias da mesma respiração com conjunções e orações subordinadas naturais ("mas", "porque", "então", "o que", "enquanto"), sem usar travessão, dois-pontos ou "só que" como muleta recorrente.
-- **Orçamento de números:** até 6 valores falados por capítulo e 25 no vídeo. O que passar disso vai para a tela ou sai. Anos não contam.
+- **Orçamento de números:** até 25 valores falados no vídeo e 9 no capítulo mais carregado; os outros ficam perto de 3 ou 4. O que passar disso vai para a tela ou sai. Anos não contam.
 - **Números legíveis em áudio:** evite empilhar 3 ou mais números novos em uma frase curta, mas prefira períodos integrados com orações subordinadas a picar o texto em fragmentos. Sempre que ajudar, ancore o valor em uma referência concreta.
 - **Português falado sóbrio e simples:** sem rigidez burocrática e sem forçar informalidade ("pra", "pro", "né?" em excesso). Substitua jargão financeiro ou corporativo ("receita mensal recorrente", "churn", "capex", "G&A") pelo efeito prático em linguagem comum (ex.: "garantir a receita por mais tempo"). Evite imperativos de apostila ("Digamos que", "Repare que", "Some as duas coisas", "Alguém pode dizer que"), dois-pontos catafórico ("conhece o roteiro:", "a resposta é simples:"), pivôs adversativos de impacto ("só que a conta que importa é outra", "mas a verdade é..."), regra de três ou anáfora decorativa ("sem X, sem Y e sem Z"), anúncio de roteiro ("vou fazer essa conta", "separando dado de estimativa") e clichês de IA.
 - **Varie as entradas das objeções:** proibido repetir molde fixo de FAQ (pergunta seca -> resposta seca -> ressalva).

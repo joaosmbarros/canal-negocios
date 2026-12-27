@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { basename } from "node:path";
 
 const TETO_TOTAL = 25; // valores falados no vídeo inteiro
-const TETO_CAPITULO = 6;
+const TETO_CAPITULO = 9; // pico medido nas referências narradas (ver referencia-roteiro.md)
 
 const args = process.argv.slice(2);
 const arquivos = args.filter((a) => !a.startsWith("--"));
@@ -31,9 +31,16 @@ const VALOR = new RegExp(
 const temUnidade = /reais|centavos|por cento|%|milh|bilh|(?<!\p{L})mil(?!\p{L})/iu;
 const ano = /^(?:19|20)\d{2}$/;
 
+// Datas, horas e números que são nome ("linha 9", "linhas 8 e 9") não pesam na memória de quem ouve.
+const MES = "(?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)";
+const FORA = new RegExp(
+  `(?<!\\p{L})(?:dia\\s+)?\\d{1,2}º?\\s+de\\s+${MES}|(?<!\\p{L})(?:às|das|são)\\s+\\d{1,2}(?::\\d{2})?(?:\\s+horas)?(?=\\s+(?:da|horas)|[.,](?!\\d))|(?<!\\p{L})linhas?\\s+\\d+(?:\\s+e\\s+\\d+)?|\\d{4}s`,
+  "giu",
+);
+
 // Conta como valor: todo número em algarismo, menos anos; por extenso, só com unidade ou escala.
 const valores = (t) =>
-  [...t.matchAll(VALOR)].map((m) => m[0].trim().replace(/[.,]$/, "")).filter((v) => (/\d/.test(v) ? !ano.test(v) : temUnidade.test(v)));
+  [...t.replace(FORA, " ").matchAll(VALOR)].map((m) => m[0].trim().replace(/[.,]$/, "")).filter((v) => (/\d/.test(v) ? !ano.test(v) : temUnidade.test(v)));
 
 let palavras = 0, total = 0, curtas = 0, falhou = false;
 for (const f of arquivos) {
