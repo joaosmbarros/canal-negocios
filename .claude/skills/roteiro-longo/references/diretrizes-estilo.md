@@ -74,6 +74,7 @@ Verifique se cada frase acrescenta informação, desenvolve um argumento ou cont
 O resultado deve apresentar densidade informacional, continuidade sintática, naturalidade linguística e coerência argumentativa, sem teatralizar informações ou recorrer a artifícios estilísticos para conferir importância ao conteúdo.
 
 ## Adaptação para narração falada (YouTube)
+- A proibição de criar suspense ou expectativa vale para a frase. Na estrutura, o vídeo deve manter uma pergunta em aberto e respondê-la aos poucos, desde que não esconda informação que o espectador precisa para entender o trecho.
 - Perguntas reais de um cético (objeções que movem o episódio) continuam permitidas; proíbem-se apenas perguntas retóricas decorativas seguidas de auto-resposta imediata ("Você sabe por quê? Porque...").
 - Mantenha português falado sóbrio e fluido: sem rigidez burocrática e sem forçar informalidade artificial ("né?", "pra", "pro" em excesso).
 - Não anuncie o que o vídeo vai fazer ("vou mostrar", "vou fazer essa conta separando dado de estimativa"). Apresente o dado e marque a estimativa apenas no ponto em que ela entra.

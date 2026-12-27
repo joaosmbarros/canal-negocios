@@ -2,42 +2,44 @@
 name: roteiro-longo
 description: Planeja a arquitetura e escreve o roteiro de um vídeo longo (8 a 12 min) em capítulos, otimizado para voz sintética em português brasileiro e com marcações de tela. Use depois da pesquisa e da viabilidade.
 ---
-Leia `.claude/linha-editorial.md`, `references/referencia-roteiro.md` e `references/diretrizes-estilo.md` antes de planejar ou escrever qualquer capítulo. Use `episodios/<id>/pesquisa.md` e `episodios/<id>/resultado.json` como únicas fontes de fatos e números.
+Leia `.claude/linha-editorial.md`, `references/referencia-roteiro.md` e `references/diretrizes-estilo.md` antes de planejar ou escrever qualquer capítulo. Use como únicas fontes de fatos e números o `episodios/<id>/pesquisa.md` e a conta do episódio (`matriz.md` no Modo A, `resultado.json` no Modo B). Abaixo, "a conta" é esse arquivo.
 
 ## Fluxo obrigatório em 2 passos (não pule o Passo 1)
 
 ### Passo 1 — Arquitetura (`roteiros/<id>-arquitetura.md`)
 Antes de escrever uma linha de narração, entregue ao autor apenas a planta do vídeo e **espere aprovação**:
 1. **Tese anti-óbvia (1 frase):** qual crença popular o vídeo desmonta e qual mecanismo econômico explica a realidade.
-2. **Ponte do gancho (1 frase):** explique como a cena inicial leva causalmente ao primeiro número ou à tese. Se for possível apagar a primeira frase sem quebrar o sentido da segunda, troque a cena.
+2. **Ponte do gancho (1 frase):** explique como a cena inicial leva causalmente à pergunta do vídeo. Se for possível apagar a primeira frase sem quebrar o sentido da segunda, troque a cena.
 3. **Alvo de duração e volume:** padrão de **8 a 12 min** (1.200 a 1.700 palavras faladas, ~7.500 a 10.500 caracteres sem linhas `#`). Só faça formato menor se o autor pedir explicitamente.
-4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado do `resultado.json` ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, e a meta de palavras.
+4. **Mapa dos capítulos:** para cada bloco, indique a **função narrativa**, a **pergunta/objeção que abre ou responde**, qual **dado da conta ou caso do `pesquisa.md`** sustenta o trecho, se algo é `[simulação]`, e a meta de palavras.
 5. **Cadeia de objeções (mínimo 3):** perguntas que um cético faria de verdade ("mas e se...?"), incluindo o melhor argumento a favor do modelo (*steelman*).
 6. **Blocos opcionais omitidos:** se deixar de fora caso histórico, metáfora ou vilão sistêmico, diga o motivo em 1 linha.
 
 ### Passo 2 — Roteiro final (`roteiros/<id>-<n>-<capitulo>.txt`)
-Só rode após aprovação do Passo 1. Grave um arquivo por capítulo. Linhas começando com `#` não são narradas (`# TELA:`, `# Fonte:`, `# resultado.json:`).
+Só rode após aprovação do Passo 1. Grave um arquivo por capítulo. Linhas começando com `#` não são narradas (`# TELA:`, `# Fonte:`, `# matriz.md:`, `# resultado.json:`).
 
 ## Regras de estrutura e conteúdo
-- **Zero saudação ou apresentação de canal:** os primeiros 15–20 s abrem direto em uma cena física/cotidiana reconhecível ou em um contraste numérico que prende atenção.
-- **Unidade de análise visível:** ancore o raciocínio em uma unidade concreta (1 pedido, 1 ciclo, 1 loja, 1 contrato) antes de escalar para médias ou setor.
-- **Fidelidade e transparência:** caso real só com fonte (link e data) presente no `pesquisa.md`. Sem dado real, trate explicitamente como simulação na fala e em `# TELA:`. Nunca invente caso, contrato ou número.
+- **Zero saudação ou apresentação de canal:** os primeiros 15–20 s abrem em uma cena concreta com alguém dentro ou em uma situação que o espectador reconhece como sua, em frase corrida. Número entra depois, para servir à pergunta; contraste numérico não abre vídeo.
+- **Unidade de análise visível:** ancore o raciocínio em uma unidade concreta (1 pedido, 1 ciclo, 1 loja, 1 contrato) antes de escalar para médias, setor ou total das empresas. No Modo A, a comparação entre empresas vem depois de uma unidade que explique o mecanismo.
+- **Fidelidade e transparência:** caso real só com fonte (link e data) presente no `pesquisa.md`. O que estiver marcado `[atribuir]` diz na fala de quem é a informação ("segundo o fundador", "a empresa diz"). Sem dado real, trate explicitamente como simulação na fala e em `# TELA:`. Nunca invente caso, contrato ou número.
 - **Patrocínio / pausa de planilha:** nunca segure a planilha por 30–60 s no meio do roteiro. Se houver patrocinador, posicione imediatamente *antes* da resposta mais surpreendente. A planilha entra apenas como menção rápida (até 5 s) no capítulo final, com o link na descrição e sem tom imperativo.
 - **Aviso legal fora da locução:** frases como "não é recomendação personalizada" vão **apenas** em `# TELA:`. Na fala, no máximo uma ressalva natural e breve ("esses números mudam de cidade pra cidade").
-- **Fechamento com tensão aberta:** termine invertendo a premissa inicial ou abrindo o problema concreto do próximo episódio. Não use tom de conclusão escolar.
+- **Fechamento em fato apurado:** termine com um fato do episódio que inverta a premissa inicial ou abra o problema concreto do próximo. Não especule sobre o futuro das empresas nem use tom de conclusão escolar.
 
 ## Regras de voz natural e síntese de áudio (vídeo inteiro)
 - **Escreva para o ouvido, não para o olho:** a regra de fluidez vale do primeiro ao último capítulo, não só na abertura.
 - **Corte o *staccato*:** evite frases isoladas de 1 a 3 palavras para forçar drama ("Errado.", "Você.", "Verdade.", "Quase nada."). No máximo 2 ou 3 no vídeo inteiro. Ligue ideias da mesma respiração com conjunções e orações subordinadas naturais ("mas", "porque", "então", "o que", "enquanto"), sem usar travessão, dois-pontos ou "só que" como muleta recorrente.
 - **Números legíveis em áudio:** evite empilhar 3 ou mais números novos em uma frase curta, mas prefira períodos integrados com orações subordinadas a picar o texto em fragmentos. Sempre que ajudar, ancore o valor em uma referência concreta.
-- **Português falado sóbrio e simples:** sem rigidez burocrática e sem forçar informalidade ("pra", "pro", "né?" em excesso). Substitua jargão financeiro ou corporativo ("receita mensal recorrente", "churn", "capex", "G&A") pelo efeito prático em linguagem comum (ex.: "garantir a receita por mais tempo"). Evite imperativos de apostila ("Digamos que", "Repare que", "Some as duas coisas", "Alguém pode dizer que"), dois-pontos catafórico ("conhece o roteiro:", "a resposta é simples:"), pivôs adversativos de impacto ("só que a conta que importa é outra", "mas a verdade é..."), regra de três ou anáfora decorativa ("sem X, sem Y e sem Z"), anúncio de roteiro ("vou fazer essa conta", "separando dado de estimativa") e clichês de IA.- **Varie as entradas das objeções:** proibido repetir molde fixo de FAQ (pergunta seca -> resposta seca -> ressalva).
+- **Português falado sóbrio e simples:** sem rigidez burocrática e sem forçar informalidade ("pra", "pro", "né?" em excesso). Substitua jargão financeiro ou corporativo ("receita mensal recorrente", "churn", "capex", "G&A") pelo efeito prático em linguagem comum (ex.: "garantir a receita por mais tempo"). Evite imperativos de apostila ("Digamos que", "Repare que", "Some as duas coisas", "Alguém pode dizer que"), dois-pontos catafórico ("conhece o roteiro:", "a resposta é simples:"), pivôs adversativos de impacto ("só que a conta que importa é outra", "mas a verdade é..."), regra de três ou anáfora decorativa ("sem X, sem Y e sem Z"), anúncio de roteiro ("vou fazer essa conta", "separando dado de estimativa") e clichês de IA.
+- **Varie as entradas das objeções:** proibido repetir molde fixo de FAQ (pergunta seca -> resposta seca -> ressalva).
 - **Não narre o gráfico:** evite "dessa barra" ou "como mostra a tabela". O áudio precisa fazer sentido mesmo sem olhar para a tela.
 
 ## Passe final obrigatório antes de entregar
 Releia apenas o texto falado (ignorando linhas `#`) e confira:
 1. Não há mais de 3 frases isoladas de 1–3 palavras no roteiro todo.
-2. Nenhum número diverge do `resultado.json` ou do `pesquisa.md`.
+2. Nenhum número diverge da conta ou do `pesquisa.md`.
 3. Todas as lacunas/estimativas estão marcadas como hipótese ou simulação.
 4. A abertura passa no teste de exclusão (apagar a primeira frase quebra a ligação com a segunda) e o texto cumpre `references/diretrizes-estilo.md` (sem jargão evitável, anúncio de roteiro, dois-pontos catafórico ou pivô adversativo de impacto).
 5. Informe ao autor a **contagem de palavras e de caracteres por capítulo e total** (só texto narrado).
-6. Antes de narrar tudo, lembre o autor de gerar **primeiro apenas a abertura** (`npm run narrar -- <id>-1-abertura`) para ouvir o ritmo.
+6. Rode a rubrica (`.claude/evals/prompt.md`) no roteiro inteiro, em subagente separado, e entregue o laudo junto com o texto. Nada é narrado antes de o autor aprovar o roteiro inteiro.
+7. Com o roteiro aprovado, sugira gerar **primeiro apenas a abertura** (`npm run narrar -- <id>-1-abertura`) para ouvir o ritmo.

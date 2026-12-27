@@ -7,7 +7,7 @@ Use este arquivo para calibrar **mecanismo narrativo e cadência em português f
 ### Abertura ancorada em experiência real (não em tese abstrata)
 - *Modern MBA (locadoras):* começa em 2ª pessoa descrevendo uma irritação universal (pousar, esperar 30 min na fila, ouvir oferta de seguro duplicado, descobrir cobrança extra depois) antes de falar um único número financeiro. Só depois desloca a culpa: o problema não é ganância do atendente, é matemática do modelo.
 - *PolyMatter (McDonald's):* parte de uma observação simples de recessão (fast food vende mais quando a renda cai) para quebrar a expectativa com um número de balanço que não combina com restaurante (US$ 39 bi em imóveis, 64% da receita de franquia vindo de aluguel).
-- **Regra para o canal:** entre na cena concreta ou na conta que dói. Só depois apresente a tese.
+- **Regra para o canal:** entre em uma cena concreta ou em uma situação que o espectador reconhece como sua. Os números e a tese vêm depois.
 
 ### Escada de objeções (*Objection Loops*)
 - Em vez de despejar explicações em ordem de livro, antecipe a dúvida exata que nasce na cabeça de um espectador cético:
