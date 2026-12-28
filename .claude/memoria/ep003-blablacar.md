@@ -1,6 +1,6 @@
 ---
 name: ep003-blablacar
-description: "Episódio 003 (BlaBlaCar), para janeiro de 2027: arquitetura aprovada em 27/12/2026; roteiro em escrita"
+description: "Episódio 003 (BlaBlaCar), para janeiro de 2027: roteiro aprovado na rubrica; esperando aprovação do autor"
 metadata:
   type: project
 ---
@@ -26,6 +26,10 @@ Em 27/12/2026 o autor escolheu o BlaBlaCar como próximo vídeo, para sair em ja
 - O Globo diz que a cobrança vale para "alguns grupos": o relato do autor bate, mas não prova que todos pagam.
 - Mostrar os dois lados da disputa com as viações, sem prever o resultado nem garantir segurança.
 
-**Próximo passo:** escrever o roteiro inteiro, rodar contador e rubrica (subagente) e entregar roteiro, laudo e `teste-leigo.md`.
+**Roteiro (27/12/2026):** sete capítulos em `roteiros/003-*.txt`, 1.900 palavras e 18 valores (o autor aceitou passar um pouco de 1.700). O autor editou o texto direto no `teste-leigo.md`; as edições foram levadas aos `.txt` (tom mais informal, sem o parágrafo "rentabilizar" do cap. 6). Ele dispensou novos leitores leigos. Entraram um parágrafo no cap. 2 sobre de onde vinha o dinheiro antes da cobrança (ônibus e o grupo) e um final novo, que volta à viagem do autor e termina na decisão pendente no Paraná. A sétima rubrica reprovou duas frases do final (itens 15 e 20), corrigidas em seguida sem nova rodada. Sócios: entraram no fim do cap. 2 (capital fechado, controle não divulgado, três fundadores, fundos, SNCF desde 2018, VNV Global com 13,7% em 30/06/2025 e sócia desde 2015), com fontes primárias em pesquisa.md 6b. A oitava rubrica aprovou (0 FAIL); em seguida tirei "fundadores como sócios" e "fundos", que a fonte lida não sustenta.
+
+**Cap. 7 e aprovação (28/12/2026):** o autor reescreveu o cap. 7 inteiro. A nona rubrica reprovou (itens 6, 15 e 11). Ele aprovou a minha proposta: leitura marcada na fala ("Na minha leitura", "A meu ver"), sem antíteses, comparação dele com aplicativo de diaristas mantida e fecho no mérito ainda não julgado no Paraná. A décima rubrica aprovou (itens 8 e 17 dispensados por ele). Depois disso entraram três ajustes de fonte: "entidades das empresas de ônibus", "o segundo teste, segundo a própria empresa" e a frase do telefone como hipótese. O autor confirmou que, em Campinas, só usou o app até achar o carro e não pegou o WhatsApp do motorista antes (registrado em pesquisa.md e matriz.md). **Roteiro aprovado pelo autor em 28/12/2026.**
+
+**Próximo passo:** conversa 3, narração e vídeo. Primeiro a abertura com --seco e o custo; gerar só com "pode gerar".
 
 É o piloto do [[fluxo-curto]]: etapa que não mudar nada aqui é candidata a sair. Ligado a [[roteiro-inteiro-antes-de-narrar]] e [[pautas-como-o-autor-quer]].

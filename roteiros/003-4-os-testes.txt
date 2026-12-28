@@ -1,0 +1,18 @@
+# Cap. 4 - Os testes que falharam
+# TELA: volta a linha do tempo de duas faixas.
+# TELA (o que aconteceu): "abr/2024 — ainda sem comissão das caronas no Brasil".
+# Fonte: TechCrunch, 02/04/2024 (lido).
+Depois dos anúncios de 2020 e 2022, que não viraram cobrança, a empresa finalmente testou cobrar no Brasil. Ela não deu as datas exatas, mas os testes com o passageiro vieram antes da assinatura do motorista, que é de meados de 2025, e quem contou como foram foi o próprio BlaBlaCar. Dois executivos da empresa descreveram num evento as tentativas que não deram certo no Brasil, segundo um site francês que publicou o relato em janeiro de 2026.
+
+# TELA (o que aconteceu): "teste 1 — passageiro paga comissão na reserva (segundo a empresa)". Data não divulgada.
+# Fonte: Le Ticket, 11/01/2026 (lido em parte) [atribuir: Benjamin Retourné e Caroline Wilsford].
+Na primeira, o passageiro pagava uma comissão no momento da reserva. Segundo a empresa, isso travou porque o brasileiro costuma reservar em cima da hora e quer ver quem é o motorista, e falar com ele pelo WhatsApp, antes de pagar qualquer coisa.
+
+# TELA (o que aconteceu): "teste 2 — contato liberado antes, passageiro paga depois (segundo a empresa)". Data não divulgada.
+# Fonte: Le Ticket e IKXO, jan/2026 (lidos) [atribuir: empresa]. A empresa chama o fenômeno de "bypass".
+A segunda tentativa resolveu esse problema e abriu outro. O contato passou a ser liberado antes, e o passageiro pagaria depois de combinar a viagem. Com o telefone do motorista na mão, os dois acertavam tudo pelo WhatsApp e não voltavam ao aplicativo. O que o relato mostra é que o passageiro usava o aplicativo para achar um carro indo para o mesmo lugar e, depois disso, já não precisava dele.
+
+# TELA: "Ônibus no app: cerca de 5 milhões de passageiros; 60% chegaram pela carona (segundo o diretor de operações)". Receita do ônibus: não divulgada.
+# Fonte: NeoFeed, 27/11/2026 (lido) [atribuir: Adrien Tahon, COO].
+Uma carona fechada por fora também afeta a venda de passagens de ônibus. Segundo o diretor de operações, cerca de 5 milhões de pessoas já compraram ônibus por ali, e 60 por cento delas chegaram pela carona. Se o passageiro aprende a resolver a viagem fora do aplicativo, a empresa arrisca perder também essa venda.
+# Simulação do passageiro (15% em três trechos do Rio) fora da fala e da tela, por decisão do autor depois do segundo leitor leigo; segue em matriz.md, seção 4.

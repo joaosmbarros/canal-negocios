@@ -1,0 +1,12 @@
+# Cap. 3 - O dinheiro não passa pelo app
+# TELA: "Rio–Cabo Frio, jun/2026: carona R$ 55 | ônibus a partir de R$ 81". Rótulo pequeno: "preços do site da empresa, levantados pelo Diário do Rio".
+# Fonte: Diário do Rio, 10/06/2026 (lido), a partir do site da empresa.
+Em junho de 2026, o jornal Diário do Rio encontrou no site da empresa uma viagem do Rio até Cabo Frio por 55 reais, num trecho em que o ônibus saía a partir de 81. O passageiro reserva pelo aplicativo, encontra o motorista no ponto combinado e paga a ele dentro do carro. Como o dinheiro vai direto de uma pessoa para a outra, a empresa não tem de onde tirar a parte dela. Os usuários são bem acostumados com esse mecanismo.
+
+# TELA: "Europa: passageiro paga no app, adiantado; empresa fica com cerca de 10%" | "Brasil: Pix ou dinheiro, direto ao motorista".
+# Fonte: El País/IHU, 2015 (lido): "cerca de 10%" de cada transação fora do Brasil.
+Na Europa o caminho é outro. O passageiro paga adiantado, pelo próprio aplicativo, e em 2015, quando chegou ao Brasil, a empresa já ficava com cerca de 10 por cento de cada transação fora daqui. Trazer esse modelo para cá parece a saída natural, e a empresa já tinha visto o que acontece quando força essa mudança.
+
+# TELA: "Alemanha, 2016: pagamento só pelo app, contato do motorista escondido até a reserva, taxa de € 2 a € 3 por reserva (ex.: Hamburgo–Colônia)". Valor só na tela. Rótulo: "número de usuários perdidos: não divulgado".
+# Fonte: Stiftung Warentest, 15/06/2016 (lido, em alemão); Basic Thinking, 15 e 17/11/2016 (lidos). Sem número de saída.
+Na Alemanha, em 2016, ela tornou obrigatório o pagamento pelo aplicativo, escondeu o telefone e o e-mail do motorista até a reserva e passou a cobrar uma taxa por reserva. Teve gente que achou um escândalo não poder mais falar com o motorista antes de reservar, e segundo a imprensa alemã as pessoas migraram para sites parecidos só que gratuitos. Quantos saíram, a gente não sabe. No Brasil, os testes de cobrança só viriam anos depois.

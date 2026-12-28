@@ -157,9 +157,21 @@ Formato de `.claude/evals/portao-tese.md` (até 90 palavras por tese). O portão
 - **Fora de um ano só:** compara 2016 (Alemanha) com 2024–2025 (Brasil) e 2025 (Índia, que segue sem cobrar). Não depende de um ano, mas depende de dois casos sem número de resultado.
 - **Reavaliação:** muda o recorte da pauta (de Brasil para comparação entre países). A regra de pautas pede ligação direta com o Brasil: a Alemanha entra só como contraste. Precisaria do número de usuários perdidos na Alemanha (Lacunas 7) ou de assumir que é relato qualitativo.
 
+## 6b. Quem é dono (consulta em 27/12/2026, a pedido do autor)
+
+| Item | Valor | Fonte | Status |
+|---|---|---|---|
+| Fundadores | Frédéric Mazzella (presidente do conselho), Nicolas Brusson (cofundador, CEO desde out/2016) e Francis Nappez | [BlaBlaCar, Our founders](https://newsroom.blablacar.com/about-us/founders) | lido (via leitura automática) |
+| Capital | Fechado. Nenhuma fonte encontrada diz quem tem o controle nem a divisão completa | busca em inglês e francês; CFNEWS "a (légèrement) réorganisé son capital" não lido | lacuna |
+| SNCF | Entrou no capital em 12/11/2018, numa rodada de € 101 milhões "com a SNCF e investidores existentes", junto com a oferta de compra da Ouibus. Participação não divulgada ("très minoritaire", segundo um diretor, via imprensa, só busca) | [BlaBlaCar newsroom, 12/11/2018](https://newsroom.blablacar.com/news/blablacar-makes-an-offer-to-acquire-ouibus-and-secures-e101-million-investment) | lido; % não divulgado |
+| Rodada de 2021 | US$ 115 milhões (€ 97 milhões), 20/04/2021, com a VNV Global (investidora antiga) e os novos Otiva J/F AB e FMZ Ventures | [BlaBlaCar newsroom, 20/04/2021](https://newsroom.blablacar.com/?p=6189) | lido |
+| VNV Global (Suécia, listada em bolsa) | 13,7% da BlaBlaCar em 30/06/2025; investe desde 2015; US$ 204,0 mi investidos; valor justo de US$ 199,3 mi; 29,0% da carteira, a maior posição | [VNV Global, relatório do 2º tri de 2025](https://storage.mfn.se/f6f66579-a3db-4a0b-8b8a-5fc3d3bfd36c/vnv-2q25-eng.pdf), pp. 4 e 7 | lido (documento oficial de companhia listada) |
+| Outros fundos citados | Accel, Index Ventures, Insight Partners, Lead Edge Capital | agregadores (Dealroom, EquityZen, multiples.vc) | só busca, fora da fala |
+| Linha de crédito de 2024 | € 100 mi (VNV) ou € 108 mi (TechCrunch/Fortune, título) | VNV 2T25 p. 7; TechCrunch 02/04/2024 | divergência de valor; fora da fala |
+
 ## 7. Lacunas e decisões para o autor
 
-1. **Experiência do autor (regra 5), resolvido em 27/12/2026:** o autor já usou o BlaBlaCar como passageiro e nunca foi cobrado pelo app. Pode entrar em primeira pessoa só como passageiro ("eu já usei como passageiro e nunca paguei nada ao aplicativo"). Nada em primeira pessoa como motorista. Última viagem: São Paulo–Campinas, maio de 2026, já na fase de cobrança. Os motoristas contaram que agora pagam uma taxa mensal para oferecer caronas, sem muito atrito. Usar como relato do autor, sem generalizar.
+1. **Experiência do autor (regra 5), resolvido em 27/12/2026:** o autor já usou o BlaBlaCar como passageiro e nunca foi cobrado pelo app. Pode entrar em primeira pessoa só como passageiro ("eu já usei como passageiro e nunca paguei nada ao aplicativo"). Nada em primeira pessoa como motorista. Última viagem: São Paulo–Campinas, maio de 2026, já na fase de cobrança. Os motoristas contaram que agora pagam uma taxa mensal para oferecer caronas, sem muito atrito. Usar como relato do autor, sem generalizar. Confirmado pelo autor em 28/12/2026: na viagem a Campinas ele só usou o aplicativo até encontrar o carro e não pegou o WhatsApp do motorista antes.
 2. **Promessa de 2015 (10% a 15% "em cerca de dois anos")** só apareceu no resumo da busca; TecMundo e Tecnoblog bloquearam a leitura. Tentar o Wayback Machine ou outro veículo antes de levar à tela. Se não fechar, contar só as promessas de 2020 e 2022, que estão lidas.
 3. **A cobrança vale para todos os motoristas?** O Globo (jun/2026) diz "alguns grupos de usuários" e que, na maior parte do país, o valor vai inteiro ao condutor. A experiência do autor confirma o lado do passageiro (nunca cobrado), o que bate com o NeoFeed (plano do passageiro só em teste). Do lado do motorista, conferir na central de ajuda da empresa se todos pagam ou só parte.
 4. **Resultado da cobrança:** quantos motoristas assinam, se houve saída de motoristas, receita do Brasil. Nada público. Tratar como desconhecido, sem simular.

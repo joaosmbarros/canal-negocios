@@ -1,0 +1,21 @@
+# Cap. 5 - Quem precisa do app toda semana
+# TELA: "Motorista frequente: mais de 90 viagens por ano no Brasil | cerca de 30 na França (segundo a empresa)".
+# Fonte: Le Ticket, 11/01/2026 (lido, francês) [atribuir: chefe de crescimento].
+Se o passageiro escapa pelo WhatsApp, o motorista também poderia escapar. Só que quem faz a mesma estrada toda semana precisa de passageiros novos a cada viagem, e é no aplicativo que eles aparecem. Segundo a empresa, os motoristas mais frequentes do Brasil fazem mais de 90 viagens por ano, contra cerca de 30 na França.
+
+# TELA: volta a linha do tempo de duas faixas.
+# TELA (o que aconteceu): "teste 3 — taxa a cada viagem, cobrada do motorista (hoje 15%)" e "meados de 2025 — teste 4, assinatura do motorista"; "2026 — teste de mensalidade do passageiro, R$ 9,99".
+# TELA: "Hoje: R$ 19,90/mês (R$ 14,90/mês no plano anual) ou 15% por viagem (segundo a empresa)".
+# Fonte: Le Ticket, 11/01/2026 [atribuir]; NeoFeed, 27/11/2026 (lido) [atribuir: empresa]. Data da taxa por viagem e forma de recolhê-la: não aparecem nas fontes lidas (Le Ticket com paywall; NeoFeed só dá o valor).
+Por isso a cobrança foi parar no motorista. Segundo a empresa, a terceira tentativa de cobrar era com uma taxa a cada viagem, que hoje é de 15 por cento e continua como opção, e em meados de 2025 veio a quarta tentativa, uma assinatura que hoje custa 19 reais e 90 centavos por mês. Do passageiro, por enquanto, eles estão só testando uma mensalidade de 9 reais e 99 centavos, mas não dá pra saber quantas pessoas estão dentro desse teste.
+
+# TELA: "Simulação do canal: cerca de 7 a 8 viagens por mês (90 por ano), 3 passageiros a R$ 55 até Cabo Frio → assinatura de R$ 2,65 por viagem; com a taxa de 15%, seriam R$ 24,75 por viagem". Rótulo: "hipóteses do canal; a empresa não diz sobre que valor incidem os 15%".
+# conta.json, motorista: frequenteSimulado (7,5 viagens/mês; assinaturaPorViagem 2,65) e viagemRioCaboFrio3Passageiros (taxa15 24,75). Hipóteses em conta.json, simulacoes.
+A assinatura custa o mesmo para quem viaja muito ou pouco, então quanto mais o motorista roda, menos ela pesa em cada viagem. Numa simulação do canal, um motorista no ritmo dos mais frequentes, umas sete ou oito viagens por mês, pagaria cerca de 2 reais e 65 centavos por viagem. Só não dá pra saber ao certo quanto disso ele repassa ao passageiro.
+
+# Fonte: motoristas acharam "normal" pagar, Le Ticket [atribuir]; relato do autor (passageiro, São Paulo–Campinas, maio de 2026), poucos motoristas, um trecho; O Globo, 10/06/2026 (lido), "alguns grupos de usuários".
+Há sinais de que o motorista aceita pagar. Na pesquisa do próprio BlaBlaCar, os motoristas acharam normal e pediram em troca mais informação sobre os passageiros e atendimento pelo WhatsApp. Nas minhas últimas viagens, os motoristas me contaram que agora pagam uma mensalidade para oferecer caronas, e que isso não causou muito atrito. E talvez nem todo motorista pague, porque em junho de 2026 o jornal O Globo informou que as taxas e os planos tinham sido implantados para alguns grupos de usuários, sem dizer quais. A empresa é fechada, então não divulga quantos motoristas pagam nem quanto o Brasil rende.
+
+# TELA: "Minas Gerais: multa de R$ 5.789,90 e remoção do veículo por transporte clandestino (DER-MG)".
+# Fonte: Rede 98, 28/07/2026 (lido), dado do DER-MG. Ação de Fepasc/Rodopar cita "repetição de trajetos e motoristas" (pesquisa.md, seção 3, item 6).
+Para o motorista, o risco é outro. Se a fiscalização entender que a viagem é transporte sem autorização, quem leva a multa é ele, e em Minas Gerais o órgão estadual que fiscaliza as estradas também pode remover o carro. E o motorista que repete a mesma rota toda semana é justamente o que está no centro da briga na Justiça.

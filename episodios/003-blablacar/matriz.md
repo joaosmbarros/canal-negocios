@@ -17,7 +17,7 @@ Tudo vem de `pesquisa.md` (consulta em 27/12/2026). Os números calculados estã
 
 **O que não se sabe:** quantos motoristas pagam, se algum saiu, quanto o Brasil fatura. O Globo (jun/2026) diz que a cobrança vale para "alguns grupos de usuários". Nada aqui diz que a cobrança deu certo.
 
-**Relato do autor (passageiro, regra 5):** São Paulo–Campinas, maio de 2026. O app não cobrou nada dele. Os motoristas das últimas viagens contaram que agora pagam uma taxa mensal para oferecer caronas, e que isso não gerou muito atrito. É o relato de poucos motoristas de um trecho, não uma amostra.
+**Relato do autor (passageiro, regra 5):** São Paulo–Campinas, maio de 2026. O app não cobrou nada dele. Confirmado pelo autor em 28/12/2026: na viagem a Campinas ele só usou o aplicativo até encontrar o carro e não pegou o WhatsApp do motorista antes. Os motoristas das últimas viagens contaram que agora pagam uma taxa mensal para oferecer caronas, e que isso não gerou muito atrito. É o relato de poucos motoristas de um trecho, não uma amostra.
 
 ## 2. O contraste entre países
 

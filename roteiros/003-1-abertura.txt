@@ -1,0 +1,14 @@
+# Cap. 1 - Abertura
+# TELA: imagem de estrada e o nome "BlaBlaCar" em texto simples. Nada de número.
+# Fonte: relato do autor (passageiro, São Paulo–Campinas, maio de 2026). Regra 5: só o que ele viveu como passageiro.
+Se você já pegou carona pelo BlaBlaCar, sabe como a viagem costuma terminar. O passageiro desce, paga o motorista no Pix ou em dinheiro, e cada um segue para o seu lado. Em maio de 2026 eu fui assim de São Paulo para Campinas, e o aplicativo não me cobrou nada. Fica a dúvida de como eles ganham dinheiro apenas conectando motoristas e caroneiros.
+
+# TELA: "BlaBlaCar: empresa francesa".
+# Fonte: avaliação de US$ 2 bi fora da fala e da tela: pesquisa.md não registra link nem data (regra 1). Comissão na Europa: El País/IHU 2015 (lido), "cerca de 10%".
+A empresa é francesa, e na Europa ficava com uma parte de cada viagem já em 2015. No Brasil, onde chegou no fim daquele ano, a história foi outra. Em abril de 2024, segundo o site americano TechCrunch, a empresa ainda não ficava com nenhuma parte das caronas feitas aqui. A cobrança em vigor hoje só começou em 2025, e no meio do caminho, em dezembro de 2024, uma decisão judicial chegou a proibir o aplicativo no Paraná.
+
+# TELA: "Por que o BlaBlaCar levou dez anos para cobrar pela carona?"
+# Fonte: TechCrunch, 02/04/2024 (lido): "não fica com nenhuma parte das transações de carona" no Brasil. Paraná: Diário do Transporte, 21/12/2024 (lido), retomado no cap. 6. Início da cobrança em 2025: NeoFeed 27/11/2026, Le Ticket 11/01/2026, O Globo 10/06/2026.
+Este vídeo tenta responder por que ela levou dez anos para cobrar pela carona no Brasil.
+
+# TELA (aviso legal curto, rodapé): "Valores variam por trecho e por época. Simulações e leituras do canal estão marcadas. Este vídeo não é recomendação personalizada nem promessa de ganho. A narração é a voz do autor gerada por IA."
