@@ -24,5 +24,5 @@ Ao fim de cada conversa de trabalho: gravar tudo na pasta do episódio e atualiz
 Antes de pauta, roteiro ou narração, leia as notas de trabalho com o autor em `.claude/memoria/` (comece pelo README).
 
 ## Identidade visual
-Editorial e sóbria, sem ícones, degradês ou enfeites. Logo só com o nome, "Negócios / Reais" empilhado (avatar: nome ou "NR").
-Fundo #161616, texto #F2F1EE, cinzas. Verde e vermelho só em gráficos e números. Títulos em Newsreader, texto em Instrument Sans. Valores em `src/tema.ts`.
+Editorial e sóbria, com colagem de documentário: fotos em preto e branco e manchetes reais em papel rasgado, palavras marcadas a giz ou canetão. Sem ícones nem degradês. Regras em `.claude/skills/video-longo/references/estilo-documentario.md`. Logo só com o nome, "Negócios / Reais" empilhado (avatar: nome ou "NR").
+Fundo #161616, texto #F2F1EE, cinzas. Verde e vermelho só em gráficos e números. Amarelo só no grifo sobre papel. Títulos em Newsreader, texto em Instrument Sans. Valores em `src/tema.ts`.
