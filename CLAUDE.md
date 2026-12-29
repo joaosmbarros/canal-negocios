@@ -2,7 +2,7 @@
 
 *Quanto custa, quanto rende e se vale a pena.*
 
-Vídeos longos (16:9) no YouTube, de educação sobre negócios na prática. Motion graphics com Remotion, narração da ElevenLabs.
+Vídeos longos (16:9) no YouTube, de educação sobre negócios na prática. Motion graphics com Remotion, narração por voz sintética (voicebox, local, ou ElevenLabs).
 
 Responda em português do Brasil.
 
@@ -11,7 +11,7 @@ Responda em português do Brasil.
 2. Estimativa aparece como estimativa (faixa, "cerca de"). Sem fonte nem estimativa explicada, o número não entra.
 3. Texto e análise são originais: não copiar roteiro nem matéria de ninguém.
 4. Não prometer lucro. O aviso de que não é recomendação personalizada aparece só na tela. Na fala cabe, no máximo, uma ressalva breve de que os valores variam.
-5. A narração é a voz clonada do autor, gerada por IA (ElevenLabs, `ELEVENLABS_VOICE_ID`). O texto só conta em primeira pessoa o que o autor realmente fez.
+5. O texto só conta em primeira pessoa o que o autor realmente fez.
 6. Narração gasta créditos pagos: só gerar quando o autor pedir. Nunca ler o `.env`.
 7. A conclusão de cada vídeo é do autor: o Claude propõe, o autor aprova ou reescreve.
 8. Nenhum episódio pode ser o mesmo roteiro com outros números: cada um traz um achado próprio.

@@ -11,3 +11,7 @@ dados/_brutos/
 public/narracao/
 episodios/*/gravacao/
 episodios/*/Transcripts_*.txt
+
+# Vídeos de arquivo baixados (brutos, pesados): fora do git
+episodios/*/videos-brutos/
+episodios/*/imagens-brutas/

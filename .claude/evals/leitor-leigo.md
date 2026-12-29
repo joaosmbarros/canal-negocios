@@ -13,8 +13,9 @@ Você gosta de vídeos sobre negócios no YouTube, mas não é da área de finan
 6. **Não entendi:** termos ou contas que você não acompanhou, com citação literal.
 
 ## Critério (aplicado na conversa do roteiro, com o laudo colado pelo autor)
-`FAIL` se ocorrer qualquer um destes:
+Roda **uma vez só**. Um leitor de IA sempre acha alguma lacuna, então só três coisas travam o roteiro (decisão do autor, 28/12/2026). `FAIL` apenas se:
 - a pergunta do item 1 é "nenhuma" ou diferente da pergunta que o vídeo responde;
-- o leitor fecharia o vídeo antes da metade das palavras (só pular para a frente é aviso, não reprova);
-- o reconto não traz a tese ou vira lista de indicadores;
-- no item 5, ninguém queria nem arriscava nada.
+- o reconto do item 3 erra ou não traz a ideia central do vídeo;
+- o item 6 aponta um termo ou uma conta que o leitor não entendeu e que é necessário para acompanhar o vídeo.
+
+Todo o resto (ponto de saída, pular trecho, o que ficou, quem queria o quê, gosto) é **sugestão**: entra numa lista para o autor decidir e não reprova. Com `FAIL`, corrija só o trecho apontado, uma rodada, e não rode o leitor leigo de novo.

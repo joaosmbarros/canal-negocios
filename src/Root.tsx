@@ -4,6 +4,7 @@ import exemplo from '../episodios/exemplo/resultado.json';
 import {Episodio, type EpisodioProps} from './composicoes';
 import {ALTURA_ROTULO, FolhaContato, MARGEM, type FolhaContatoProps} from './componentes/FolhaContato';
 import {Ep001, type Ep001Props} from './episodios/Ep001';
+import {Ep003, estimada003, type Ep003Props} from './episodios/Ep003';
 import {EstiloDocumentario} from './referencia/EstiloDocumentario';
 import {fontesCarregadas} from './fontes';
 import {carregarNarracao} from './narracao';
@@ -51,6 +52,21 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={10 * FPS}
         defaultProps={{narracaoId: '001', narracao: null} satisfies Ep001Props}
         calculateMetadata={metadadosComNarracao}
+      />
+      <Composition
+        id="Ep003"
+        component={Ep003}
+        width={1920}
+        height={1080}
+        fps={FPS}
+        durationInFrames={10 * FPS}
+        defaultProps={{narracaoId: '003', narracao: null} satisfies Ep003Props}
+        calculateMetadata={async (opcoes) => {
+          const r = await metadadosComNarracao(opcoes);
+          if (r.props.narracao) return r;
+          // Sem narração: duração da estimativa (as cenas usam os mesmos tempos).
+          return {...r, durationInFrames: Math.ceil((estimada003().duracaoSegundos + FOLGA_SEGUNDOS) * FPS)};
+        }}
       />
       {/* Referência do estilo de colagem. Não é peça publicada. */}
       <Composition

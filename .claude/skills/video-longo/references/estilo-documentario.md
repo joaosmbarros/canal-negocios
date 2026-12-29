@@ -16,6 +16,8 @@ Aprovado pelo autor em 27/12/2026. Referência: composição `EstiloDocumentario
 5. **Cor:** amarelo só no grifo; canetão vermelho só em número. Giz sempre claro.
 6. **Colagem não substitui gráfico.** Comparação de vários valores e linha do tempo seguem limpas, sem papel em cada item. Alternar cenas de colagem com cenas simples, para o recurso não cansar.
 7. A fala precisa fazer sentido sem a imagem.
+8. **Marca e telas da empresa do episódio (decisão do autor, 28/12/2026):** pode entrar o logo e prints do app e do site da empresa analisada, para identificá-la e mostrar o que a fala comenta (preço, tela de cobrança). Crédito "Reprodução: site/app de <empresa>, <data>". Não pode: propaganda da empresa, trecho de telejornal ou de vídeo de terceiros, nem print com dado pessoal de usuário ou motorista.
+9. **Movimento:** evitar mais de uns 15 s seguidos de só texto no fundo escuro. Recursos livres: mapas desenhados a partir do Natural Earth (domínio público), bandeiras nacionais (desenho oficial, sem direito autoral), números que contam, barras que crescem, balões de conversa genéricos (sem logo nem cara de app), clipes de arquivo e transição de papel entre cenas. Sem ícones nem degradês.
 
 ## Preparar uma foto
 `python3 scripts/recortar.py foto original.tif public/<id>/nome.png --area x0 y0 x1 y1` (precisa de `opencv-python` e `numpy`). Use o arquivo original em alta. Mude `--semente` para variar o rasgo entre fotos.

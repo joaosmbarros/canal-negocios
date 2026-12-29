@@ -1,6 +1,6 @@
 // Colagem de documentário: recortes rasgados, manchetes e marcas à mão. Regras em .claude/skills/video-longo/references/estilo-documentario.md
 import React, {useLayoutEffect, useRef, useState} from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {cores, fontes} from '../tema';
 
 const textura = (n: string) => staticFile(`texturas/${n}.png`);
@@ -86,4 +86,22 @@ export const Fonte: React.FC<{children: React.ReactNode}> = ({children}) => (
 export const Grao: React.FC = () => {
   const g = Math.floor(useCurrentFrame() / 3);
   return <AbsoluteFill style={{backgroundImage: `url(${textura('grao')})`, backgroundPosition: `${(g * 317) % 1920}px ${(g * 211) % 1080}px`, mixBlendMode: 'overlay', opacity: 0.2}} />;
+};
+
+/**
+ * Clipe de arquivo numa moldura de cópia fotográfica, um pouco torto, que pousa como o Recorte.
+ * `video` é um MP4 de `public/` já cortado e em preto e branco (2 a 6 s, sem som).
+ * Os filmes de arquivo têm 640 × 480: por isso ficam em moldura, nunca em tela cheia.
+ */
+export const Clipe: React.FC<{video: string; em: number; x: number; y: number; largura: number; giro?: number}> = ({video, em, x, y, largura, giro = 0}) => {
+  const f = useCurrentFrame();
+  const e = interpolate(f, [em, em + 9], [0, 1], {...lim, easing: Easing.out(Easing.cubic)});
+  return (
+    <div style={{position: 'absolute', left: x, top: y, width: largura, padding: 18, paddingBottom: 46, background: '#E8E4DA', opacity: interpolate(f, [em, em + 3], [0, 1], lim), transform: `translateY(${(1 - e) * -26}px) rotate(${giro + (1 - e) * 2.5}deg) scale(${1.07 - 0.07 * e})`, boxShadow: '0 18px 30px rgba(0,0,0,.55)'}}>
+      <div style={{position: 'relative', aspectRatio: '4 / 3', overflow: 'hidden', background: '#111'}}>
+        <OffthreadVideo src={staticFile(video)} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.05)'}} />
+        <div style={{position: 'absolute', inset: 0, boxShadow: 'inset 0 0 90px rgba(0,0,0,.55)'}} />
+      </div>
+    </div>
+  );
 };

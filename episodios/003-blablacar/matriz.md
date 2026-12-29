@@ -12,7 +12,7 @@ Tudo vem de `pesquisa.md` (consulta em 27/12/2026). Os números calculados estã
 | Teste 1 | entre 2024 e 2025 | passageiro, comissão na reserva | abandonado: quem reserva em cima da hora quer ver o motorista no WhatsApp antes de pagar | Le Ticket 11/01/2026 `[atribuir]` |
 | Teste 2 ("match and pay") | idem | passageiro, paga depois do contato | abandonado: os dois combinam por fora e não voltam (*bypass*) | Le Ticket; IKXO `[atribuir]` |
 | Teste 3 | idem | motorista, por viagem | virou a opção de 15% | Le Ticket `[atribuir]` |
-| Teste 4 | meados de 2025 | motorista, assinatura | em vigor: R$ 19,90/mês, R$ 14,90/mês no plano anual, ou 15% por viagem | NeoFeed 27/11/2026 `[atribuir]` |
+| Teste 4 | meados de 2025 | motorista, assinatura | em vigor: R$ 19,99/mês no app (28/12/2026; NeoFeed dava R$ 19,90), R$ 14,90/mês no plano anual, ou 15% por viagem | NeoFeed 27/11/2026 `[atribuir]`; app visto pelo autor em 28/12/2026 |
 | Passageiro, hoje | 2026 | passageiro, R$ 9,99/mês | teste inicial, sem resultado público | NeoFeed 27/11/2026 `[atribuir]` |
 
 **O que não se sabe:** quantos motoristas pagam, se algum saiu, quanto o Brasil fatura. O Globo (jun/2026) diz que a cobrança vale para "alguns grupos de usuários". Nada aqui diz que a cobrança deu certo.
@@ -32,13 +32,13 @@ Tudo vem de `pesquisa.md` (consulta em 27/12/2026). Os números calculados estã
 
 | | Valor | Origem |
 |---|---|---|
-| A assinatura mensal sai mais barata que os 15% a partir de | **R$ 132,67** recebidos no mês | R$ 19,90 ÷ 0,15 |
+| A assinatura mensal sai mais barata que os 15% a partir de | **R$ 133,27** recebidos no mês | R$ 19,99 ÷ 0,15 |
 | No plano anual, a partir de | R$ 99,33 por mês | R$ 14,90 ÷ 0,15 |
 | Uma viagem Rio–Cabo Frio com 3 passageiros | R$ 165 recebidos; 15% = R$ 24,75 | 3 × R$ 55 |
-| Exemplo abaixo do empate: 1 Rio–Macaé no mês com 2 passageiros | R$ 124 recebidos, menos que R$ 132,67; 15% = R$ 18,60, menos que a assinatura | 2 × R$ 62 |
-| **Motorista frequente [simulação]**: 90 viagens por ano, todas Rio–Cabo Frio cheias | 7,5 viagens e R$ 1.237,50 por mês; 15% seriam R$ 185,63; a assinatura de R$ 19,90 sai a **R$ 2,65 por viagem**, 1,6% do que ele recebe | "mais de 90 viagens/ano", Le Ticket `[atribuir]`; o resto é hipótese |
+| Exemplo abaixo do empate: 1 Rio–Macaé no mês com 2 passageiros | R$ 124 recebidos, menos que R$ 133,27; 15% = R$ 18,60, menos que a assinatura | 2 × R$ 62 |
+| **Motorista frequente [simulação]**: 90 viagens por ano, todas Rio–Cabo Frio cheias | 7,5 viagens e R$ 1.237,50 por mês; 15% seriam R$ 185,63; a assinatura de R$ 19,99 sai a **R$ 2,67 por viagem**, 1,6% do que ele recebe | "mais de 90 viagens/ano", Le Ticket `[atribuir]`; o resto é hipótese |
 
-**O que a conta mostra:** a assinatura é desenhada para quem dirige muito. Para o motorista frequente, o custo vira trocado por viagem. O critério para os 15% saírem mais baratos é receber menos de R$ 132,67 no mês (R$ 99,33 no plano anual), qualquer que seja o número de viagens. Quem paga pouco por viagem é justamente quem usa o app toda semana para encher o carro.
+**O que a conta mostra:** a assinatura é desenhada para quem dirige muito. Para o motorista frequente, o custo vira trocado por viagem. O critério para os 15% saírem mais baratos é receber menos de R$ 133,27 no mês (R$ 99,33 no plano anual), qualquer que seja o número de viagens. Quem paga pouco por viagem é justamente quem usa o app toda semana para encher o carro.
 
 ## 4. A conta do passageiro, se pagasse os 15% prometidos [simulação]
 

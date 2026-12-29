@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const r2 = (x) => Math.round(x * 100) / 100;
 
 const entradas = {
-  assinaturaMensal: 19.9,      // NeoFeed 27/11/2026 [atribuir à empresa]
+  assinaturaMensal: 19.99,     // app do BlaBlaCar, tela da assinatura Piloto vista pelo autor em 28/12/2026 (NeoFeed 27/11/2026 dizia 19,90)
   assinaturaPlanoAnual: 14.9,  // idem, por mês
   taxaPorViagem: 0.15,         // idem; presumo 15% do valor recebido pelo motorista
   taxaPrometidaPassageiro: 0.15, // Startups 13/05/2022 (promessa, nunca aplicada em escala)
